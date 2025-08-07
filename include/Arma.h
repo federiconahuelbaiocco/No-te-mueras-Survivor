@@ -1,31 +1,35 @@
 #pragma once
-#include <vector>
-#include "Proyectil.h"
-#include "Personaje.h"
+#include <SFML/Graphics.hpp>
+#include "SoundManager.h"
 #include "EntityManager.h"
+#include "Proyectil.h"
 
-class Arma
-{
-public:
-    Arma(sf::Texture& texturaProyectil, sf::Texture& texturaArma, Personaje* duenio, EntityManager* entityManager);
-
-    void update(float deltaTime, sf::View& view);
-    void render(sf::RenderWindow& window);
-    std::vector<Proyectil*>& getProyectiles();
-
+class Arma {
 private:
-    Personaje* duenio;
-    EntityManager* entityManager;
-
-    sf::Texture& texturaProyectil;
-    sf::Texture& texturaSpriteSheetArma;
     sf::Sprite spriteArma;
+    sf::Texture texturaArma;
+    sf::Texture texturaProyectil;
+    sf::Texture texturaEfectoDisparo;
 
-    int totalFrames = 10;
-    int frameWidth ;
-    int frameHeight ;
+    float tiempoEntreDisparos = 0.5f;
+    float tiempoDesdeUltimoDisparo = 0.f;
+    float velocidadProyectil;
 
-    std::vector<Proyectil*> proyectiles;
-    sf::Clock relojDisparo;
-    float intervaloDisparo = 1.f;
+    SoundManager* soundManager;
+    EntityManager* entityManager = nullptr;
+
+public:
+    Arma(float cadenciaDisparo, float velocidadProyectil, SoundManager* soundManager);
+
+    void update(float deltaTime);
+    void render(sf::RenderWindow& window) const;
+
+    void setEntityManager(EntityManager* manager);
+    void disparar(sf::Vector2f desde, sf::Vector2f direccion);
+
+    void apuntarHacia(sf::Vector2f objetivo);
+    void setPosicion(sf::Vector2f posicion);
+
+    sf::Vector2f getPuntaDelArma() const;
+    sf::Vector2f direccionHaciaMasCercano(sf::Vector2f desde, const std::vector<sf::Vector2f>& enemigos) const;
 };

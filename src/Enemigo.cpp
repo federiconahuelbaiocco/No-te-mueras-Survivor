@@ -1,52 +1,76 @@
 #include "Enemigo.h"
 #include <cmath>
 
-Enemigo::Enemigo(sf::Texture& texture, const sf::Vector2f& posicionInicial, float velocidad, float escala)
-    : Entity(texture)
+Enemigo::Enemigo(sf::Texture& texture, const sf::Vector2f& posicionInicial, float velocidad, float escala, int vidaInicial)
+    : Entity(texture, posicionInicial, velocidad, escala), vida(vidaInicial)
 {
-    sprite.setPosition(posicionInicial);
-    speed = velocidad;
-    frameWidth = texture.getSize().x / 6;
-    frameHeight = texture.getSize().y;
-    sprite.setScale(escala, escala);
-    totalFrames = 6;
-    sprite.setTextureRect(sf::IntRect(0, 0, frameWidth, frameHeight));
-    sprite.setOrigin(sprite.getLocalBounds().width / 2.f, sprite.getLocalBounds().height / 2.f);
+    setSpritePosition(posicionInicial);
+    setSpeed(velocidad);
+
+    int anchoFrame = 192 / 4;
+    int altoFrame = 48;
+    setFrameSize(anchoFrame, altoFrame);
+    setTotalFrames(4);
+
+    setSpriteScale(escala, escala);
+    setSpriteTextureRect(sf::IntRect(0, 0, anchoFrame, altoFrame));
+    setSpriteOrigin(anchoFrame / 2.f, altoFrame / 2.f);
+
+    escalaBase = escala;
 }
 
 void Enemigo::update(float deltaTime, sf::View& view) {
     sf::Vector2f playerPos = view.getCenter();
-    sf::Vector2f currentPos = sprite.getPosition();
+    sf::Vector2f currentPos = getPosition();
     sf::Vector2f direction = playerPos - currentPos;
 
     float length = std::sqrt(direction.x * direction.x + direction.y * direction.y);
     if (length != 0)
         direction /= length;
 
-    if (direction.x < 0)
-        sprite.setScale(-std::abs(sprite.getScale().x), sprite.getScale().y);
-    else
-        sprite.setScale(std::abs(sprite.getScale().x), sprite.getScale().y);
+    float escalaX = direction.x < 0 ? -std::abs(getSpriteScale().x) : std::abs(getSpriteScale().x);
+    setSpriteScale(escalaX, getSpriteScale().y);
 
-    sprite.move(direction * speed * deltaTime);
-
-
+    move(direction * getSpeed() * deltaTime);
     actualizarAnimacion();
 }
 
-void Enemigo::actualizarAnimacion()
-{
-    if (clock.getElapsedTime() >= frameTime)
-    {
-        currentFrame = (currentFrame + 1) % totalFrames;
-        sprite.setTextureRect(sf::IntRect(currentFrame * frameWidth, 0, frameWidth, frameHeight));
-        clock.restart();
+void Enemigo::actualizarAnimacion() {
+    float escalaActual = std::abs(getSpriteScale().x);
+    float factorEscala = escalaActual / escalaBase;
+    sf::Time velocidadAjustada = getFrameTime() * factorEscala;
+
+    if (getClock().getElapsedTime() >= velocidadAjustada) {
+        setCurrentFrame((getCurrentFrame() + 1) % getTotalFrames());
+        setSpriteTextureRect(sf::IntRect(getCurrentFrame() * getFrameWidth(), 0, getFrameWidth(), getFrameHeight()));
+        getClock().restart();
     }
 }
 
-/*sf::FloatRect Enemigo::getHitbox() const {
-    sf::Vector2f pos = sprite.getPosition();
-    sf::Vector2f scale = sprite.getScale();
-    float w = frameWidth * 0.4f * std::abs(scale.x);
-    float h = frameHeight * 0.5f * scale.y;
-}*/
+void Enemigo::setDrop(EntityManager* manager, sf::Texture* texturaXP) {
+    entityManager = manager;
+    xpTexture = texturaXP;
+}
+
+void Enemigo::recibirDanio(int cantidad) {
+    vida -= cantidad;
+    getSprite().setColor(sf::Color(255, 100, 100));
+
+    if (vida <= 0 && !muerto)
+        kill();
+}
+
+void Enemigo::kill() {
+    muerto = true;
+    Entity::kill();
+    if (entityManager && xpTexture) {
+        entityManager->spawnGema(*xpTexture, getPosition());
+
+    }
+}
+bool Enemigo::isAlive() const {
+    return !muerto;
+}
+void Enemigo::mover(sf::Vector2f desplazamiento) {
+    move(desplazamiento);
+}

@@ -1,39 +1,43 @@
 #pragma once
 #include <SFML/Graphics.hpp>
-#include "SoundManager.h"
-#include "PauseMenu.h"
+#include "ChunkManager.h"
+#include "HUD.h"
 #include "Personaje.h"
+#include "PauseMenu.h"
 #include "EntityManager.h"
 #include "CollisionManager.h"
-#include "HUD.h"
-#include "PauseMenu.h"
 #include "SoundManager.h"
-#include "ChunkManager.h"
+#include "Arma.h"
+#include "iostream"
+#include "SaveSystem.h"
+#include "SaveData.h"
+#include "RankingManager.h"
+
 
 class Gameplay {
 public:
-    Gameplay(sf::RenderWindow& window, SoundManager& soundManager);
+    explicit Gameplay(sf::RenderWindow& win, SoundManager& soundManager, const std::string& nombreJugador);
     ~Gameplay();
+
     int run();
+    bool cargarPartida(int slot);Personaje* getPersonaje() const {return personaje;}
+    float getDuracionPartida() const {return tiempoPartida.getElapsedTime().asSeconds();}
 
 private:
-    void handleEvents();
-    void update(float deltaTime);
-    void render();
-
     sf::RenderWindow& window;
     sf::View view;
+    sf::Sprite backgroundMap;
 
     SoundManager& soundManager;
-    PauseMenu pauseMenu;
-
-    Personaje* personaje = nullptr;
-    HUD* hud = nullptr;
-    CollisionManager* collisionManager = nullptr;
-    EntityManager entityManager;
     ChunkManager chunkManager;
+    HUD* hud = nullptr;
+    Personaje* personaje = nullptr;
+    PauseMenu pauseMenu;
+    EntityManager entityManager;
+    CollisionManager* collisionManager = nullptr;
 
-    sf::Texture tilesetTexture;
+    Arma arma;  // ← Arma flotante
+
     sf::Texture playerTexture;
     sf::Texture deathTexture;
     sf::Texture enemigoTexture1;
@@ -45,14 +49,37 @@ private:
     sf::Texture bossTexture;
     sf::Texture pocionTexture;
     sf::Texture xpTexture;
-    sf::Texture backgroundMapTexture;
-    sf::Sprite backgroundMap;
-    bool animacionMuerteTerminada = false;
-    bool volverAlMenu = false;
+    sf::Texture hudTexture;
+    sf::Texture tilesetTexture;
 
     sf::Font hudFont;
     sf::Text gameOverText;
     sf::Text salirText;
 
+    bool animacionMuerteTerminada = false;
+    bool volverAlMenu = false;
+
     sf::Clock tiempoPartida;
+    sf::Clock relojPocion;
+    float intervaloPocion = 15.f;
+    sf::Clock relojBoss;
+    float tiempoAparicionBoss = 60.f;
+    bool bossSpawneado = false;
+    sf::Clock relojEnemyWave;
+    float tiempoEntreWaves = 15.f;
+    int enemigosPorWave = 30;
+    sf::Text bossText;
+    sf::Clock relojBossTexto;
+    float duracionBossTexto = 4.f;
+    bool mostrarBossTexto = false;
+    bool seReprodujoSonidoMuerte = false;
+    std::string nombreJugador;
+
+    RankingManager rankingManager{5};
+
+
+
+    void handleEvents();
+    void update(float deltaTime);
+    void render();
 };

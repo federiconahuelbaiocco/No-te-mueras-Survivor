@@ -2,69 +2,92 @@
 #include <SFML/Window/Keyboard.hpp>
 #include <iostream>
 
-Personaje::Personaje(sf::Texture& playerTexture, sf::Texture& deathTexture)
-    : Entity(playerTexture), deathTexture(&deathTexture)
+
+Personaje::Personaje(sf::Texture& texturaVivo, sf::Texture& deathTexture, SoundManager* soundManager, float cadencia, float velocidadProyectil)
+    : Entity(texturaVivo),
+      deathTexture(&deathTexture),
+      arma(cadencia, velocidadProyectil, soundManager)
 {
-    totalFrames = 4;
-    totalFramesMuerte = 4;
-
-    frameWidth = texture.getSize().x / totalFrames;
-    frameHeight = texture.getSize().y;
-
-    frameInicioMuerte = 0;
-    sprite.setTextureRect(sf::IntRect(0, 0, frameWidth, frameHeight));
-    sprite.setOrigin(frameWidth / 2.f, frameHeight * 0.7f);
-    sprite.setScale(1.5f, 1.5f);
-    sprite.setPosition(0.f, 0.f);
+    setSpeed(200.f);
+    int ancho = texturaVivo.getSize().x / 4;
+    int alto = texturaVivo.getSize().y;
+    setFrameSize(ancho, alto);
+    setTotalFrames(4);
+    setSpriteTextureRect(sf::IntRect(0, 0, ancho, alto));
+    setSpriteOrigin(ancho / 2.f, alto / 2.f);
 }
 
+
+SaveData Personaje::generarSaveData(const std::string& nombreJugador) const {
+    auto pos = getPosition();
+    return SaveData(
+        nombreJugador,
+        pos.x, pos.y,
+        vida, vidaMaxima,
+        xp, xpParaSubir,
+        nivel,
+        danio,
+        score
+    );
+}
+
+// Restaura cada campo desde el registro binario
+void Personaje::cargarDesdeSaveData(const SaveData& data) {
+    setPosition({ data.getX(), data.getY() });
+    vida        = data.getVida();
+    vidaMaxima  = data.getVidaMaxima();
+    xp          = data.getXP();
+    xpParaSubir = data.getXPParaSubir();
+    nivel       = data.getNivel();
+    danio       = data.getDanio();
+    score       = data.getScore();
+
+    // Asegura que la barra de vida, animaciones, etc., estÃ©n al tanto del nuevo estado
+    // (por ejemplo, podrÃ­as actualizar el HUD aquÃ­)
+}
 void Personaje::update(float deltaTime, sf::View& view) {
-    if ((estaRecibiendoDanio || estaSiendoCurado) && flashClock.getElapsedTime().asMilliseconds() > 150) {
+    if ((estaRecibiendoDanio || estaSiendoCurado || estaRecolectandoXP) && flashClock.getElapsedTime().asMilliseconds() > 250) {
         sprite.setColor(sf::Color::White);
         estaRecibiendoDanio = false;
         estaSiendoCurado = false;
-    }
+        estaRecolectandoXP = false;
 
+    }
     if (muerto) {
         reproducirAnimacionMuerte(deltaTime);
         return;
     }
-
+    arma.update(deltaTime);
     mover(deltaTime, view);
     actualizarAnimacion();
 }
 
 void Personaje::mover(float deltaTime, sf::View& view) {
-    sf::Vector2f direction(0.f, 0.f);
-    sf::Vector2f pos = sprite.getPosition();
+    estaMoviendo = false;
 
-    if (sf::Keyboard::isKeyPressed(sf::Keyboard::W))
-        direction.y = -speed;
-    if (sf::Keyboard::isKeyPressed(sf::Keyboard::S))
-        direction.y = speed;
-    if (sf::Keyboard::isKeyPressed(sf::Keyboard::D)) {
-        direction.x = speed;
-        sprite.setScale(1.5f, 1.5f);
-    }
-    if (sf::Keyboard::isKeyPressed(sf::Keyboard::A)) {
-        direction.x = -speed;
-        sprite.setScale(-1.5f, 1.5f);
-    }
-
-    if (direction != sf::Vector2f(0.f, 0.f)) {
-        sprite.move(direction * deltaTime * 60.f);
-        view.move(direction * deltaTime * 60.f);
+    if (sf::Keyboard::isKeyPressed(sf::Keyboard::W) || sf::Keyboard::isKeyPressed(sf::Keyboard::Up)) {
+        move({0, -getSpeed() * deltaTime});
         estaMoviendo = true;
-    } else {
-        estaMoviendo = false;
+    }
+    if (sf::Keyboard::isKeyPressed(sf::Keyboard::S) || sf::Keyboard::isKeyPressed(sf::Keyboard::Down)) {
+        move({0, getSpeed() * deltaTime});
+        estaMoviendo = true;
+    }
+    if (sf::Keyboard::isKeyPressed(sf::Keyboard::A) || sf::Keyboard::isKeyPressed(sf::Keyboard::Left)) {
+        move({-getSpeed() * deltaTime, 0});
+        estaMoviendo = true;
+    }
+    if (sf::Keyboard::isKeyPressed(sf::Keyboard::D) || sf::Keyboard::isKeyPressed(sf::Keyboard::Right)) {
+        move({getSpeed() * deltaTime, 0});
+        estaMoviendo = true;
     }
 }
 
 void Personaje::actualizarAnimacion() {
-    if (estaMoviendo && clock.getElapsedTime() >= frameTime) {
-        currentFrame = (currentFrame + 1) % totalFrames;
-        sprite.setTextureRect(sf::IntRect(currentFrame * frameWidth, 0, frameWidth, frameHeight));
-        clock.restart();
+    if (getClock().getElapsedTime() >= getFrameTime()) {
+        setCurrentFrame((getCurrentFrame() + 1) % getTotalFrames());
+        setSpriteTextureRect(sf::IntRect(getCurrentFrame() * getFrameWidth(), 0, getFrameWidth(), getFrameHeight()));
+        getClock().restart();
     }
 }
 
@@ -75,31 +98,24 @@ void Personaje::reproducirAnimacionMuerte(float deltaTime) {
         clock.restart();
     }
 }
-
-sf::Vector2f Personaje::getPosition() const {
-    return sprite.getPosition();
-}
-
 void Personaje::recibirDanio(int cantidad) {
     vida -= cantidad;
-    if (vida < 0) vida = 0;
-
-    //std::cout << "El personaje recibió " << cantidad << " de daño. Vida actual: " << vida << "\n";
+    if (vida < 0)
+        vida = 0;
 
     if (vida == 0 && !muerto) {
-        //std::cout << "¡El personaje ha muerto!\n";
+
         kill();
     }
     sprite.setColor(sf::Color::Red);
     estaRecibiendoDanio = true;
     flashClock.restart();
-
 }
 
 void Personaje::curar(int cantidad) {
     vida += cantidad;
-    if (vida > 100) vida = 100;
-
+    if (vida > 100)
+        vida = 100;
     sprite.setColor(sf::Color::Green);
     estaSiendoCurado = true;
     flashClock.restart();
@@ -107,34 +123,30 @@ void Personaje::curar(int cantidad) {
 
 void Personaje::ganarXP(int cantidad) {
     xp += cantidad;
-    std::cout << "XP: " << xp << " / " << xpParaSubir << " (Nivel " << nivel << ")\n";
-
+    sprite.setColor(sf::Color(100, 200, 255));
+    estaRecolectandoXP = true;
+    flashClock.restart();
     while (xp >= xpParaSubir) {
         xp -= xpParaSubir;
-        nivel++;
-        xpParaSubir += 50;
-        std::cout << "¡Subiste al nivel " << nivel << "!\n";
-        vida = 100;
+        subirNivel();
     }
 }
+void Personaje::subirNivel() {
+    nivel++;
 
-int Personaje::getVida() const {
-    return vida;
-}
-int Personaje::getNivel() const {
-     return nivel;
-}
-int Personaje::getXP() const {
-     return xp;
-}
-int Personaje::getXPParaSubir() const {
-     return xpParaSubir;
-}
+    xpParaSubir = static_cast<int>(xpParaSubir * factorEscaladoXP);
+    vida = 100;
+    vidaMaxima += 10;
+    velocidad += 5.f;
+    vida = vidaMaxima;
+    danio = 1 + static_cast<int>(nivel * 1.f);
+    std::cout << "Â¡Subiste al nivel " << nivel << "! Vida: " << vidaMaxima << ", DaÃ±o: " << danio << ", Velocidad: " << velocidad << ", PrÃ³xima XP: " << xpParaSubir << "\n";
 
-bool Personaje::estaMuerto() const {
-     return muerto;
-}
+    sprite.setColor(sf::Color(255, 215, 0));
+    estaRecolectandoXP = true;
+    flashClock.restart();
 
+}
 void Personaje::kill() {
     alive = false;
     muerto = true;
@@ -153,26 +165,42 @@ void Personaje::kill() {
     clock.restart();
 }
 
-int Personaje::getCurrentFrame() const {
-    return currentFrame;
+bool Personaje::estaMuerto() const {
+    return muerto;
 }
 
-int Personaje::getFrameInicioMuerte() const {
-    return frameInicioMuerte;
+void Personaje::agregarScore(int cantidad) {
+     score += cantidad;
 }
 
-/*sf::FloatRect Personaje::getHitbox() const {
-    sf::Vector2f pos = sprite.getPosition();
-    sf::Vector2f scale = sprite.getScale();
+int Personaje::getScore() const{
+     return score;
+}
 
-    float ancho = frameWidth * 0.4f * std::abs(scale.x);  // Ajustá proporción según cuerpo
-    float alto = frameHeight * 0.6f * scale.y;
+int Personaje::getVidaMaxima() const {
+    return vidaMaxima;
+}
 
-    return sf::FloatRect(
-        pos.x - ancho / 2.f,
-        pos.y - alto / 2.f,
-        ancho,
-        alto
-    );*/
+float Personaje::getVelocidad() const {
+    return velocidad;
+}
 
+int Personaje::getDanio() const {
+    return danio;
+}
 
+int Personaje::getVida() const { return vida; }
+int Personaje::getNivel() const { return nivel; }
+int Personaje::getXP() const { return xp; }
+int Personaje::getXPParaSubir() const { return xpParaSubir; }
+int Personaje::getCurrentFrame() const {return Entity::getCurrentFrame();}
+
+int Personaje::getFrameInicioMuerte() const { return frameInicioMuerte; }
+
+sf::Vector2f Personaje::getPosition() const {
+    return Entity::getPosition();
+}
+
+Arma& Personaje::getArma() {
+    return arma;
+}

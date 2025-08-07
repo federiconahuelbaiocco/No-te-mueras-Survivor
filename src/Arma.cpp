@@ -1,143 +1,85 @@
 #include "Arma.h"
-#include "Enemigo.h"
-#include <algorithm>
 #include <cmath>
-#include <limits>
+#include <stdexcept>
 
-const std::vector<int> posicionesX = {0, 43, 86, 129, 172, 215, 258, 301, 344, 387};
-const std::vector<float> angulosPorFrame = {
-    180.f, 160.f, 140.f, 120.f, 100.f, 80.f, 60.f, 40.f, 20.f, 0.f
-};
-
-Arma::Arma(sf::Texture& texturaProyectil, sf::Texture& texturaArma, Personaje* duenio, EntityManager* entityManager)
-    : texturaProyectil(texturaProyectil),
-      texturaSpriteSheetArma(texturaArma),
-      duenio(duenio),
-      entityManager(entityManager)
+Arma::Arma(float cadenciaDisparo, float velocidadProyectil, SoundManager* soundManager)
+    : tiempoEntreDisparos(cadenciaDisparo),
+      velocidadProyectil(velocidadProyectil),
+      soundManager(soundManager)
 {
-    totalFrames = 10;
-    frameWidth = 43; // Cada frame ocupa ~43.2 px, redondeamos abajo
-    frameHeight = texturaSpriteSheetArma.getSize().y;
+    if (!texturaArma.loadFromFile("Assets/Weapons/1.png") ||
+        !texturaProyectil.loadFromFile("Assets/Weapons/Projectiles/1.png") ||
+        !texturaEfectoDisparo.loadFromFile("Assets/Weapons/Effects/6_1.png"))
+        throw std::runtime_error("No se pudieron cargar texturas del arma.");
 
-    spriteArma.setTexture(texturaSpriteSheetArma);
-    spriteArma.setTextureRect(sf::IntRect(0, 0, frameWidth, frameHeight));
-    spriteArma.setOrigin(frameWidth / 2.f, frameHeight);
-    spriteArma.setScale(2.f, 2.f);
+    spriteArma.setTexture(texturaArma);
+    int columnas = 9, columnaQueQuiero = 4;
+    int anchoFrame = texturaArma.getSize().x / columnas;
+    int altoFrame = texturaArma.getSize().y;
 
-    relojDisparo.restart();
+    spriteArma.setTextureRect(sf::IntRect(columnaQueQuiero * anchoFrame, 0, anchoFrame, altoFrame));
+    spriteArma.setOrigin(anchoFrame / 2.f, altoFrame / 2.f);
 }
 
-void Arma::update(float deltaTime, sf::View& view)
-{
-    sf::Vector2f posDuenio = duenio->getPosition();
-    spriteArma.setPosition(posDuenio);
-
-    // Buscar enemigo más cercano
-    float distanciaMinima = std::numeric_limits<float>::max();
-    Entity* objetivo = nullptr;
-
-    for (Entity* e : entityManager->getEntities())
-    {
-        if (dynamic_cast<Enemigo*>(e) && e->isAlive())
-        {
-            float dx = posDuenio.x - e->getPosition().x;
-            float dy = posDuenio.y - e->getPosition().y;
-            float distancia = std::sqrt(dx * dx + dy * dy);
-
-            if (distancia < distanciaMinima)
-            {
-                distanciaMinima = distancia;
-                objetivo = e;
-            }
-        }
-    }
-
-    if (objetivo)
-    {
-        sf::Vector2f dir = objetivo->getPosition() - posDuenio;
-        float angulo = std::atan2(dir.y, dir.x) * 180.f / 3.14159f;
-        if (angulo < 0) angulo += 360.f;
-
-        // Reinterpretar 180° como abajo y 90° como arriba (giro antihorario)
-        bool reflejar = false;
-        float anguloSimetrico = angulo;
-
-        if (angulo > 180.f)
-        {
-            reflejar = true;
-            anguloSimetrico = 360.f - angulo;
-        }
-
-        // Buscar el frame más cercano
-        int frame = 0;
-        float menorDiferencia = 999.f;
-
-        for (int i = 0; i < angulosPorFrame.size(); ++i)
-        {
-            float diff = std::abs(angulosPorFrame[i] - anguloSimetrico);
-            if (diff < menorDiferencia)
-            {
-                menorDiferencia = diff;
-                frame = i;
-            }
-        }
-
-        int x = posicionesX[frame];
-        spriteArma.setTextureRect(sf::IntRect(x, 0, frameWidth, frameHeight));
-        spriteArma.setScale(reflejar ? -2.f : 2.f, 2.f);
-
-        // Disparo automático
-        if (relojDisparo.getElapsedTime().asSeconds() >= intervaloDisparo)
-        {
-            float magnitud = std::sqrt(dir.x * dir.x + dir.y * dir.y);
-            if (magnitud > 0) dir /= magnitud;
-
-            proyectiles.push_back(new Proyectil(texturaProyectil, posDuenio, dir));
-            relojDisparo.restart();
-        }
-    }
-
-    for (auto* p : proyectiles)
-        p->update(deltaTime, view);
-
-    proyectiles.erase(std::remove_if(proyectiles.begin(), proyectiles.end(),
-        [&](Proyectil* p)
-    {
-        if (p->fueraDePantalla(view))
-        {
-            delete p;
-            return true;
-        }
-        return false;
-    }), proyectiles.end());
+void Arma::setEntityManager(EntityManager* manager) {
+    entityManager = manager;
 }
 
-void Arma::render(sf::RenderWindow& window)
-{
-    // Dibuja el arma en su posición actual
+void Arma::update(float deltaTime) {
+    tiempoDesdeUltimoDisparo += deltaTime;
+}
+
+void Arma::render(sf::RenderWindow& window) const {
     window.draw(spriteArma);
+}
 
-    // Dibuja los proyectiles activos
-    for (auto* proyectil : proyectiles)
-        window.draw(*proyectil);
+void Arma::setPosicion(sf::Vector2f posicion) {
+    spriteArma.setPosition(posicion);
+}
 
-    // Diagnóstico visual: mostrar todos los frames alineados
-    for (int i = 0; i < totalFrames; ++i)
-    {
-        sf::Sprite frameDebug;
-        frameDebug.setTexture(texturaSpriteSheetArma);
+void Arma::apuntarHacia(sf::Vector2f objetivo) {
+    sf::Vector2f dir = objetivo - spriteArma.getPosition();
+    float angulo = std::atan2(dir.y, dir.x) * 180.f / 3.14159f;
+    spriteArma.setRotation(angulo);
+}
 
-        // Usá corte lineal o corregido según tu hoja (ver discusión sobre frameWidth real)
-        int x = posicionesX[i];
-        frameDebug.setTextureRect(sf::IntRect(x, 0, frameWidth, frameHeight));
-        frameDebug.setScale(2.f, 2.f);
-        frameDebug.setPosition(100.f + i * (frameWidth * 2.f + 5.f), 550.f);  // Alineados abajo
+void Arma::disparar(sf::Vector2f desde, sf::Vector2f direccion) {
+    if (tiempoDesdeUltimoDisparo >= tiempoEntreDisparos && entityManager) {
+        Proyectil* nuevo = new Proyectil(
+            texturaProyectil,
+            getPuntaDelArma(),
+            direccion,
+            velocidadProyectil,
+            texturaEfectoDisparo
+        );
 
-        window.draw(frameDebug);
+        entityManager->add(nuevo);
+        tiempoDesdeUltimoDisparo = 0.f;
+
+        if (soundManager)
+            soundManager->playDisparoSoundEffect();
     }
 }
 
-std::vector<Proyectil*>& Arma::getProyectiles()
-{
-    return proyectiles;
+sf::Vector2f Arma::getPuntaDelArma() const {
+    sf::FloatRect bounds = spriteArma.getLocalBounds();
+    sf::Vector2f localTip(bounds.width, bounds.height / 2.f);
+    return spriteArma.getTransform().transformPoint(localTip);
+}
+
+sf::Vector2f Arma::direccionHaciaMasCercano(sf::Vector2f desde, const std::vector<sf::Vector2f>& enemigos) const {
+    float menorDistancia = std::numeric_limits<float>::max();
+    sf::Vector2f objetivo;
+
+    for (const auto& pos : enemigos) {
+        float d = std::hypot(pos.x - desde.x, pos.y - desde.y);
+        if (d < menorDistancia) {
+            menorDistancia = d;
+            objetivo = pos;
+        }
+    }
+
+    sf::Vector2f direccion = objetivo - desde;
+    float mag = std::sqrt(direccion.x * direccion.x + direccion.y * direccion.y);
+    return (mag != 0.f) ? direccion / mag : sf::Vector2f(1.f, 0.f);
 }

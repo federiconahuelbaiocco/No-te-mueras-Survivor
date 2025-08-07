@@ -7,22 +7,18 @@ HUD::HUD(Personaje* personaje)
     if (!font.loadFromFile("Assets/Fonts/font1.ttf"))
         throw std::runtime_error("No se pudo cargar la fuente del HUD.");
 
-    // Vida
+
     fondoVida.setSize(sf::Vector2f(200.f, 20.f));
     fondoVida.setFillColor(sf::Color(50, 50, 50));
     fondoVida.setPosition(15.f, 15.f);
-
-
 
     barraVida.setSize(sf::Vector2f(200.f, 20.f));
     barraVida.setFillColor(sf::Color::Red);
     barraVida.setPosition(15.f, 15.f);
 
-    // Experiencia
     fondoXP.setSize(sf::Vector2f(200.f, 12.f));
     fondoXP.setFillColor(sf::Color(50, 50, 50));
     fondoXP.setPosition(15.f, 45.f);
-
 
     barraXP.setSize(sf::Vector2f(200.f, 12.f));
     barraXP.setFillColor(sf::Color::Blue);
@@ -34,7 +30,6 @@ HUD::HUD(Personaje* personaje)
     textoVida.setFillColor(sf::Color::White);
     textoVida.setPosition(225.f, 15.f);
 
-
     textoNivel.setFont(font);
     textoNivel.setCharacterSize(12);
     textoNivel.setFillColor(sf::Color::Yellow);
@@ -44,16 +39,21 @@ HUD::HUD(Personaje* personaje)
     textoTiempo.setCharacterSize(14);
     textoTiempo.setFillColor(sf::Color::White);
     textoTiempo.setPosition(800.f, 10.f);
+
+    textoScore.setFont(font);
+    textoScore.setCharacterSize(14);
+    textoScore.setFillColor(sf::Color::White);
+    textoScore.setPosition(15.f, 70.f);
 }
 
 void HUD::update(float deltaTime, sf::Time tiempoTotal)
 {
-    // VIDA
-    float vidaPorcentaje = static_cast<float>(personaje->getVida()) / 100.f;
+
+    float vidaPorcentaje = static_cast<float>(personaje->getVida()) / personaje->getVidaMaxima();
     barraVida.setSize(sf::Vector2f(200.f * vidaPorcentaje, 20.f));
 
     std::stringstream ssVida;
-    ssVida << "Vida: " << personaje->getVida() << " / 100";
+    ssVida << "Vida: " << personaje->getVida() << " / " << personaje->getVidaMaxima();
     textoVida.setString(ssVida.str());
 
     // XP
@@ -74,6 +74,10 @@ void HUD::update(float deltaTime, sf::Time tiempoTotal)
     std::stringstream ssTiempo;
     ssTiempo << "Tiempo: " << minutos << "m " << segundos << "s";
     textoTiempo.setString(ssTiempo.str());
+
+    std::stringstream ssScore;
+    ssScore << "Score: " << personaje->getScore();
+    textoScore.setString(ssScore.str());
 }
 
 void HUD::render(sf::RenderWindow& window)
@@ -85,4 +89,5 @@ void HUD::render(sf::RenderWindow& window)
     window.draw(textoVida);
     window.draw(textoNivel);
     window.draw(textoTiempo);
+    window.draw(textoScore);
 }

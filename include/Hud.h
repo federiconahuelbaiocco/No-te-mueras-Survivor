@@ -16,6 +16,7 @@ private:
     sf::Text textoXP;
     sf::Text textoNivel;
     sf::Text textoTiempo;
+    sf::Text textoScore;
 
     sf::RectangleShape fondoVida;
     sf::RectangleShape barraVida;

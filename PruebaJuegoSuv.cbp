@@ -42,6 +42,7 @@
 			<Add library="sfml-audio" />
 			<Add directory="SFML/lib" />
 		</Linker>
+		<Unit filename="include/Arma.h" />
 		<Unit filename="include/Boss.h" />
 		<Unit filename="include/ChunkManager.h" />
 		<Unit filename="include/CollisionManager.h" />
@@ -55,9 +56,14 @@
 		<Unit filename="include/PauseMenu.h" />
 		<Unit filename="include/Personaje.h" />
 		<Unit filename="include/PocionDeVida.h" />
+		<Unit filename="include/Proyectil.h" />
+		<Unit filename="include/SaveData.h" />
+		<Unit filename="include/SaveSystem.h" />
 		<Unit filename="include/SoundManager.h" />
 		<Unit filename="include/TileMap.h" />
+		<Unit filename="include/rankingManager.h" />
 		<Unit filename="main.cpp" />
+		<Unit filename="src/Arma.cpp" />
 		<Unit filename="src/Boss.cpp" />
 		<Unit filename="src/ChunkManager.cpp" />
 		<Unit filename="src/CollisionManager.cpp" />
@@ -71,8 +77,12 @@
 		<Unit filename="src/PauseMenu.cpp" />
 		<Unit filename="src/Personaje.cpp" />
 		<Unit filename="src/PocionDeVida.cpp" />
+		<Unit filename="src/Proyectil.cpp" />
+		<Unit filename="src/SaveData.cpp" />
+		<Unit filename="src/SaveSystem.cpp" />
 		<Unit filename="src/SoundManager.cpp" />
 		<Unit filename="src/TileMap.cpp" />
+		<Unit filename="src/rankingManager.cpp" />
 		<Extensions>
 			<lib_finder disable_auto="1" />
 		</Extensions>

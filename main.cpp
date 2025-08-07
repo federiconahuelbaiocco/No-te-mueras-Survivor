@@ -3,65 +3,116 @@
 #include "Menu.h"
 #include "Gameplay.h"
 #include "SoundManager.h"
-#include "iostream"
+#include "SaveSystem.h"
+#include "SaveData.h"
+#include "RankingManager.h"
+#include <iostream>
 
 int main()
 {
-    sf::RenderWindow window(sf::VideoMode(1000, 650), "Survivor - Menú");
+    sf::RenderWindow window({1000, 650}, "Survivor - Menú");
     SoundManager soundManager;
 
-    std::unique_ptr<Gameplay> partidaGuardada;
-    bool hayPartidaEnPausa = false;
     int estado = 0;
+    bool partidaPausada = false;
+    std::unique_ptr<Gameplay> partida;
+    std::string nombreJugador;
 
     while (window.isOpen() && estado != -1)
     {
-        switch (estado)
+        if (estado == 0)
         {
-        case 0:
-        {
-            Menu menu(window, soundManager, hayPartidaEnPausa);
-            estado = menu.run();  // espera Play / Continue / Exit
-            break;
+            Menu menu(window, soundManager, partidaPausada);
+            estado = menu.run();
+            nombreJugador = menu.getNombreJugador();
+            partidaPausada = false;
         }
 
-        case 1:
+        else if (estado == 1)
         {
-            try
+            partida = std::make_unique<Gameplay>(window, soundManager, nombreJugador);
+            int resultado = partida->run();
+            partidaPausada = (resultado == 2);
+
+            if (partida)
             {
-                partidaGuardada = std::make_unique<Gameplay>(window, soundManager);
-                estado = partidaGuardada->run();
-                hayPartidaEnPausa = true;
+                RankingManager rm(10);
+                rm.load("rankings.txt");
+                int score = partida->getPersonaje()->getScore();
+                int nivel = partida->getPersonaje()->getNivel();
+                float duracion = partida->getDuracionPartida();
+                rm.addEntry(nombreJugador, score, nivel, duracion);
+                rm.save("rankings.txt");
             }
-            catch (const std::exception& e)
-            {
-                std::cerr << "Error al iniciar Gameplay: " << e.what() << "\n";
-                std::cin.get();  // ← Espera input y evita qaue cierre la consola
-                estado = 0;
-            }
-            break;
-        }
 
-
-        case 2:    // Continuar
-        {
-            if (partidaGuardada)
-                estado = partidaGuardada->run();
-            else
-                estado = 0;  // fallback al menú si no hay partida
-            break;
-        }
-
-        case 3:
-        {
-            // futuro: cargar partida
             estado = 0;
-            break;
         }
 
-        default:
-            estado = -1;
-            break;
+        else if (estado == 2)
+        {
+            if (partida)
+            {
+                int resultado = partida->run();
+                partidaPausada = (resultado == 2);
+
+                RankingManager rm(10);
+                rm.load("rankings.txt");
+                int score = partida->getPersonaje()->getScore();
+                int nivel = partida->getPersonaje()->getNivel();
+                float duracion = partida->getDuracionPartida();
+                rm.addEntry(nombreJugador, score, nivel, duracion);
+                rm.save("rankings.txt");
+            }
+
+            estado = 0;
+        }
+
+        else if (estado >= 11 && estado <= 13)
+        {
+            int slot = estado - 10;
+            if (!SaveSystem::existePartida(slot))
+            {
+                estado = 0;
+                continue;
+            }
+
+            partida = std::make_unique<Gameplay>(window, soundManager, nombreJugador);
+            if (partida->cargarPartida(slot))
+            {
+                int resultado = partida->run();
+                partidaPausada = (resultado == 2);
+
+                if (partida)
+                {
+                    RankingManager rm(10);
+                    rm.load("rankings.txt");
+                    int score = partida->getPersonaje()->getScore();
+                    int nivel = partida->getPersonaje()->getNivel();
+                    float duracion = partida->getDuracionPartida();
+                    rm.addEntry(nombreJugador, score, nivel, duracion);
+                    rm.save("rankings.txt");
+                }
+            }
+
+            estado = 0;
+        }
+
+        else if (estado == 3)
+        {
+            RankingManager rm(10);
+            rm.load("rankings.txt");
+            rm.mostrarRanking(window);
+            estado = 0;
+        }
+
+        else if (estado == -1)
+        {
+            window.close();
+        }
+
+        else
+        {
+            estado = 0;
         }
     }
 
