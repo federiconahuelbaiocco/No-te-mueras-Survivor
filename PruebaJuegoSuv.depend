@@ -6455,7 +6455,7 @@
 	<vector>
 	<SFML/Graphics.hpp>
 
-1752267281 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv\src\rankingmanager.cpp
+1752266508 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv\src\rankingmanager.cpp
 	"RankingManager.h"
 	<fstream>
 	<algorithm>
@@ -6469,4 +6469,4466 @@
 1751071011 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv\src\savesystem.cpp
 	"SaveSystem.h"
 	<fstream>
+
+1753055565 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\main.cpp
+	<SFML/Graphics.hpp>
+	<memory>
+	<iostream>
+	<string>
+	"Menu.h"
+	"Gameplay.h"
+	"SoundManager.h"
+	"RegistroRanking.h"
+	"Archivo.h"
+	<SFML/Graphics.hpp>
+	<memory>
+	"Menu.h"
+	"Gameplay.h"
+	"SoundManager.h"
+	"SaveSystem.h"
+	"SaveData.h"
+	<iostream>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics.hpp
+	<SFML/Window.hpp>
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/CircleShape.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/ConvexShape.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Font.hpp>
+	<SFML/Graphics/Glyph.hpp>
+	<SFML/Graphics/Image.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/RectangleShape.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Graphics/RenderTexture.hpp>
+	<SFML/Graphics/RenderWindow.hpp>
+	<SFML/Graphics/Shader.hpp>
+	<SFML/Graphics/Shape.hpp>
+	<SFML/Graphics/Sprite.hpp>
+	<SFML/Graphics/Text.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/Graphics/VertexBuffer.hpp>
+	<SFML/Graphics/View.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\window.hpp
+	<SFML/System.hpp>
+	<SFML/Window/Clipboard.hpp>
+	<SFML/Window/Context.hpp>
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/Window/Cursor.hpp>
+	<SFML/Window/Event.hpp>
+	<SFML/Window/Joystick.hpp>
+	<SFML/Window/Keyboard.hpp>
+	<SFML/Window/Mouse.hpp>
+	<SFML/Window/Sensor.hpp>
+	<SFML/Window/Touch.hpp>
+	<SFML/Window/VideoMode.hpp>
+	<SFML/Window/Window.hpp>
+	<SFML/Window/WindowHandle.hpp>
+	<SFML/Window/WindowStyle.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Clock.hpp>
+	<SFML/System/Err.hpp>
+	<SFML/System/FileInputStream.hpp>
+	<SFML/System/InputStream.hpp>
+	<SFML/System/Lock.hpp>
+	<SFML/System/MemoryInputStream.hpp>
+	<SFML/System/Mutex.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Sleep.hpp>
+	<SFML/System/String.hpp>
+	<SFML/System/Thread.hpp>
+	<SFML/System/ThreadLocal.hpp>
+	<SFML/System/ThreadLocalPtr.hpp>
+	<SFML/System/Time.hpp>
+	<SFML/System/Utf.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/Vector3.hpp>
+
+1539635488 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\config.hpp
+	"TargetConditionals.h"
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\clock.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Time.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\time.hpp
+	<SFML/System/Export.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\err.hpp
+	<SFML/System/Export.hpp>
+	<ostream>
+
+1539635488 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\fileinputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Export.hpp>
+	<SFML/System/InputStream.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<cstdio>
+	<string>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\inputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Export.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\noncopyable.hpp
+	<SFML/System/Export.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\lock.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\memoryinputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/InputStream.hpp>
+	<SFML/System/Export.hpp>
+	<cstdlib>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\mutex.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\sleep.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Time.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\string.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Utf.hpp>
+	<iterator>
+	<locale>
+	<string>
+	<SFML/System/String.inl>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\utf.hpp
+	<SFML/Config.hpp>
+	<algorithm>
+	<locale>
+	<string>
+	<cstdlib>
+	<SFML/System/Utf.inl>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\utf.inl
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\string.inl
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\thread.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<cstdlib>
+	<SFML/System/Thread.inl>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\thread.inl
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\threadlocal.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<cstdlib>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\threadlocalptr.hpp
+	<SFML/System/ThreadLocal.hpp>
+	<SFML/System/ThreadLocalPtr.inl>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\threadlocalptr.inl
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\vector2.hpp
+	<SFML/System/Vector2.inl>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\vector2.inl
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\vector3.hpp
+	<SFML/System/Vector3.inl>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\system\vector3.inl
+
+1539635488 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\window\clipboard.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/String.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\window\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\window\context.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\window\glresource.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\window\contextsettings.hpp
+	<SFML/Config.hpp>
+
+1539635488 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\window\cursor.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\window\event.hpp
+	<SFML/Config.hpp>
+	<SFML/Window/Joystick.hpp>
+	<SFML/Window/Keyboard.hpp>
+	<SFML/Window/Mouse.hpp>
+	<SFML/Window/Sensor.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\window\joystick.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/String.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\window\keyboard.hpp
+	<SFML/Window/Export.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\window\mouse.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\window\sensor.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector3.hpp>
+	<SFML/System/Time.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\window\touch.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\window\videomode.hpp
+	<SFML/Window/Export.hpp>
+	<vector>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\window\window.hpp
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/Window/Cursor.hpp>
+	<SFML/Window/Export.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/Window/VideoMode.hpp>
+	<SFML/Window/WindowHandle.hpp>
+	<SFML/Window/WindowStyle.hpp>
+	<SFML/System/Clock.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/String.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\window\windowhandle.hpp
+	<SFML/Config.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\window\windowstyle.hpp
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\blendmode.hpp
+	<SFML/Graphics/Export.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\circleshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\shape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\drawable.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\renderstates.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/Transform.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\transform.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\rect.hpp
+	<SFML/System/Vector2.hpp>
+	<algorithm>
+	<SFML/Graphics/Rect.inl>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\rect.inl
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\transformable.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Transform.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\vertexarray.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<vector>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\vertex.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\color.hpp
+	<SFML/Graphics/Export.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\primitivetype.hpp
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\convexshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+	<vector>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\font.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Glyph.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/String.hpp>
+	<map>
+	<string>
+	<vector>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\glyph.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\texture.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Image.hpp>
+	<SFML/Window/GlResource.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\image.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<string>
+	<vector>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\rectangleshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\rendertarget.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/View.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\view.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\rendertexture.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Window/ContextSettings.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\renderwindow.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Graphics/Image.hpp>
+	<SFML/Window/Window.hpp>
+	<string>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\shader.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Glsl.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/Vector3.hpp>
+	<map>
+	<string>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\glsl.hpp
+	<SFML/Graphics/Transform.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/Vector3.hpp>
+	<SFML/Graphics/Glsl.inl>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\glsl.inl
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\sprite.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/Graphics/Rect.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\text.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/Font.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/System/String.hpp>
+	<string>
+	<vector>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\graphics\vertexbuffer.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Window/GlResource.hpp>
+
+1751916178 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\menu.h
+	<SFML/Graphics.hpp>
+	"SoundManager.h"
+	"iostream"
+
+1750970282 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\soundmanager.h
+	<SFML/Audio.hpp>
+	<string>
+	<SFML/Audio.hpp>
+	<string>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\audio.hpp
+	<SFML/System.hpp>
+	<SFML/Audio/InputSoundFile.hpp>
+	<SFML/Audio/Listener.hpp>
+	<SFML/Audio/Music.hpp>
+	<SFML/Audio/OutputSoundFile.hpp>
+	<SFML/Audio/Sound.hpp>
+	<SFML/Audio/SoundBuffer.hpp>
+	<SFML/Audio/SoundBufferRecorder.hpp>
+	<SFML/Audio/SoundFileFactory.hpp>
+	<SFML/Audio/SoundFileReader.hpp>
+	<SFML/Audio/SoundFileWriter.hpp>
+	<SFML/Audio/SoundRecorder.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<SFML/Audio/SoundStream.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\audio\inputsoundfile.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Time.hpp>
+	<string>
+	<algorithm>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\audio\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\audio\listener.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/System/Vector3.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\audio\music.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundStream.hpp>
+	<SFML/Audio/InputSoundFile.hpp>
+	<SFML/System/Mutex.hpp>
+	<SFML/System/Time.hpp>
+	<string>
+	<vector>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\audio\soundstream.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<SFML/System/Thread.hpp>
+	<SFML/System/Time.hpp>
+	<SFML/System/Mutex.hpp>
+	<cstdlib>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\audio\soundsource.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/AlResource.hpp>
+	<SFML/System/Vector3.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\audio\alresource.hpp
+	<SFML/Audio/Export.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\audio\outputsoundfile.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<string>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\audio\sound.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<SFML/System/Time.hpp>
+	<cstdlib>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\audio\soundbuffer.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/AlResource.hpp>
+	<SFML/System/Time.hpp>
+	<string>
+	<vector>
+	<set>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\audio\soundbufferrecorder.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundBuffer.hpp>
+	<SFML/Audio/SoundRecorder.hpp>
+	<vector>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\audio\soundrecorder.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/AlResource.hpp>
+	<SFML/System/Thread.hpp>
+	<SFML/System/Time.hpp>
+	<vector>
+	<string>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\audio\soundfilefactory.hpp
+	<SFML/Audio/Export.hpp>
+	<string>
+	<vector>
+	<SFML/Audio/SoundFileFactory.inl>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\audio\soundfilefactory.inl
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\audio\soundfilereader.hpp
+	<SFML/Audio/Export.hpp>
+	<string>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ult_fede\sfml\include\sfml\audio\soundfilewriter.hpp
+	<SFML/Audio/Export.hpp>
+	<string>
+
+1752891595 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\gameplay.h
+	<SFML/Graphics.hpp>
+	"ChunkManager.h"
+	"HUD.h"
+	"Personaje.h"
+	"PauseMenu.h"
+	"EntityManager.h"
+	"CollisionManager.h"
+	"SoundManager.h"
+	"Arma.h"
+	"iostream"
+	"SaveSystem.h"
+	"SaveData.h"
+	"rankingManager.h"
+	"Archivo.h"
+
+1750876074 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\chunkmanager.h
+	<SFML/Graphics.hpp>
+	<map>
+	<vector>
+	"TileMap.h"
+
+1750876074 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\tilemap.h
+	<SFML/Graphics.hpp>
+
+1750951646 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\hud.h
+	<SFML/Graphics.hpp>
+	"Personaje.h"
+
+1751053988 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\personaje.h
+	"Entity.h"
+	"Arma.h"
+	"SaveData.h"
+	<SFML/Graphics.hpp>
+
+1750954386 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\entity.h
+	<SFML/Graphics.hpp>
+
+1751049870 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\arma.h
+	<SFML/Graphics.hpp>
+	"SoundManager.h"
+	"EntityManager.h"
+	"Proyectil.h"
+
+1750953608 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\entitymanager.h
+	<vector>
+	"Entity.h"
+	<SFML/Graphics.hpp>
+
+1751049870 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\proyectil.h
+	"Entity.h"
+
+1751070900 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\savedata.h
+	<string>
+	<cstring>
+
+1752021488 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\pausemenu.h
+	<SFML/Graphics.hpp>
+	"SoundManager.h"
+	"SaveSystem.h"
+	"SaveData.h"
+
+1751071016 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\savesystem.h
+	<string>
+	"SaveData.h"
+
+1750959940 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\collisionmanager.h
+	"EntityManager.h"
+	"Personaje.h"
+	"Enemigo.h"
+	"PocionDeVida.h"
+	"GemaDeExperiencia.h"
+	"Boss.h"
+	"SoundManager.h"
+
+1750959738 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\enemigo.h
+	"Entity.h"
+	"EntityManager.h"
+
+1750215802 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\pociondevida.h
+	"Entity.h"
+
+1750216078 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\gemadeexperiencia.h
+	"Entity.h"
+
+1750959854 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\boss.h
+	"Entity.h"
+	"EntityManager.h"
+	"Enemigo.h"
+
+1753056241 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\rankingmanager.h
+	"RegistroRanking.h"
+	"Archivo.h"
+
+1751049870 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\arma.cpp
+	"Arma.h"
+	<cmath>
+	<stdexcept>
+
+1750956624 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\boss.cpp
+	"Boss.h"
+	<cmath>
+
+1750876658 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\chunkmanager.cpp
+	<iostream>
+	"ChunkManager.h"
+	<cmath>
+	<cstdlib>
+
+1751050788 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\collisionmanager.cpp
+	"CollisionManager.h"
+	"SoundManager.h"
+	<iostream>
+	<cmath>
+
+1750959738 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\enemigo.cpp
+	"Enemigo.h"
+	<cmath>
+
+1750975280 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\entity.cpp
+	"Entity.h"
+
+1751049870 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\entitymanager.cpp
+	"EntityManager.h"
+	"Enemigo.h"
+	"Boss.h"
+	"PocionDeVida.h"
+	"GemaDeExperiencia.h"
+	"Proyectil.h"
+	<cmath>
+
+1752962700 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\gameplay.cpp
+	"Gameplay.h"
+	<cmath>
+	<iostream>
+	"Personaje.h"
+	"SoundManager.h"
+	"SaveSystem.h"
+	"SaveData.h"
+	"rankingManager.h"
+	"Archivo.h"
+	"RegistroRanking.h"
+
+1750902030 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\gemadeexperiencia.cpp
+	"GemaDeExperiencia.h"
+	<cmath>
+
+1750953610 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\hud.cpp
+	"HUD.h"
+	<sstream>
+
+1751919238 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\menu.cpp
+	"Menu.h"
+	"SoundManager.h"
+	"SaveSystem.h"
+	<SFML/System.hpp>
+	<SFML/Graphics.hpp>
+
+1752021518 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\pausemenu.cpp
+	"PauseMenu.h"
+	<stdexcept>
+	<iostream>
+
+1751053972 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\personaje.cpp
+	"Personaje.h"
+	<SFML/Window/Keyboard.hpp>
+	<iostream>
+
+1750887606 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\pociondevida.cpp
+	"PocionDeVida.h"
+	<cmath>
+
+1751049870 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\proyectil.cpp
+	"Proyectil.h"
+	<cmath>
+
+1753056397 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\rankingmanager.cpp
+	"rankingManager.h"
+	<iostream>
+
+1751054310 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\savedata.cpp
+	"SaveData.h"
+	<iostream>
+
+1751071012 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\savesystem.cpp
+	"SaveSystem.h"
+	<fstream>
+
+1750974038 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\soundmanager.cpp
+	"SoundManager.h"
+	"Personaje.h"
+	<stdexcept>
+	<iostream>
+
+1750876074 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\tilemap.cpp
+	"TileMap.h"
+	<iostream>
+
+1753056309 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\archivo.cpp
+	"Archivo.h"
+	<cstdio>
+	<iostream>
+
+1753056309 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\archivo.h
+	"RegistroRanking.h"
+	<cstring>
+	<iostream>
+
+1753056256 c:\users\herna\downloads\pruebajuegosuv_ult_fede\include\registroranking.h
+	<cstring>
+
+1752893172 source:c:\users\herna\downloads\pruebajuegosuv_ult_fede\src\registroranking.cpp
+	"RegistroRanking.h"
+	"Menu.h"
+	"Personaje.h"
+	"Gameplay.h"
+	<iostream>
+
+1751049870 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\arma.cpp
+	"Arma.h"
+	<cmath>
+	<stdexcept>
+
+1751049870 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\arma.h
+	<SFML/Graphics.hpp>
+	"SoundManager.h"
+	"EntityManager.h"
+	"Proyectil.h"
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics.hpp
+	<SFML/Window.hpp>
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/CircleShape.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/ConvexShape.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Font.hpp>
+	<SFML/Graphics/Glyph.hpp>
+	<SFML/Graphics/Image.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/RectangleShape.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Graphics/RenderTexture.hpp>
+	<SFML/Graphics/RenderWindow.hpp>
+	<SFML/Graphics/Shader.hpp>
+	<SFML/Graphics/Shape.hpp>
+	<SFML/Graphics/Sprite.hpp>
+	<SFML/Graphics/Text.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/Graphics/VertexBuffer.hpp>
+	<SFML/Graphics/View.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\window.hpp
+	<SFML/System.hpp>
+	<SFML/Window/Clipboard.hpp>
+	<SFML/Window/Context.hpp>
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/Window/Cursor.hpp>
+	<SFML/Window/Event.hpp>
+	<SFML/Window/Joystick.hpp>
+	<SFML/Window/Keyboard.hpp>
+	<SFML/Window/Mouse.hpp>
+	<SFML/Window/Sensor.hpp>
+	<SFML/Window/Touch.hpp>
+	<SFML/Window/VideoMode.hpp>
+	<SFML/Window/Window.hpp>
+	<SFML/Window/WindowHandle.hpp>
+	<SFML/Window/WindowStyle.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Clock.hpp>
+	<SFML/System/Err.hpp>
+	<SFML/System/FileInputStream.hpp>
+	<SFML/System/InputStream.hpp>
+	<SFML/System/Lock.hpp>
+	<SFML/System/MemoryInputStream.hpp>
+	<SFML/System/Mutex.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Sleep.hpp>
+	<SFML/System/String.hpp>
+	<SFML/System/Thread.hpp>
+	<SFML/System/ThreadLocal.hpp>
+	<SFML/System/ThreadLocalPtr.hpp>
+	<SFML/System/Time.hpp>
+	<SFML/System/Utf.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/Vector3.hpp>
+
+1539635488 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\config.hpp
+	"TargetConditionals.h"
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\clock.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Time.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\time.hpp
+	<SFML/System/Export.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\err.hpp
+	<SFML/System/Export.hpp>
+	<ostream>
+
+1539635488 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\fileinputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Export.hpp>
+	<SFML/System/InputStream.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<cstdio>
+	<string>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\inputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Export.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\noncopyable.hpp
+	<SFML/System/Export.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\lock.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\memoryinputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/InputStream.hpp>
+	<SFML/System/Export.hpp>
+	<cstdlib>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\mutex.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\sleep.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Time.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\string.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Utf.hpp>
+	<iterator>
+	<locale>
+	<string>
+	<SFML/System/String.inl>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\utf.hpp
+	<SFML/Config.hpp>
+	<algorithm>
+	<locale>
+	<string>
+	<cstdlib>
+	<SFML/System/Utf.inl>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\utf.inl
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\string.inl
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\thread.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<cstdlib>
+	<SFML/System/Thread.inl>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\thread.inl
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\threadlocal.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<cstdlib>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\threadlocalptr.hpp
+	<SFML/System/ThreadLocal.hpp>
+	<SFML/System/ThreadLocalPtr.inl>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\threadlocalptr.inl
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\vector2.hpp
+	<SFML/System/Vector2.inl>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\vector2.inl
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\vector3.hpp
+	<SFML/System/Vector3.inl>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\system\vector3.inl
+
+1539635488 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\window\clipboard.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/String.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\window\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\window\context.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\window\glresource.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\window\contextsettings.hpp
+	<SFML/Config.hpp>
+
+1539635488 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\window\cursor.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\window\event.hpp
+	<SFML/Config.hpp>
+	<SFML/Window/Joystick.hpp>
+	<SFML/Window/Keyboard.hpp>
+	<SFML/Window/Mouse.hpp>
+	<SFML/Window/Sensor.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\window\joystick.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/String.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\window\keyboard.hpp
+	<SFML/Window/Export.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\window\mouse.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\window\sensor.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector3.hpp>
+	<SFML/System/Time.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\window\touch.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\window\videomode.hpp
+	<SFML/Window/Export.hpp>
+	<vector>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\window\window.hpp
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/Window/Cursor.hpp>
+	<SFML/Window/Export.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/Window/VideoMode.hpp>
+	<SFML/Window/WindowHandle.hpp>
+	<SFML/Window/WindowStyle.hpp>
+	<SFML/System/Clock.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/String.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\window\windowhandle.hpp
+	<SFML/Config.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\window\windowstyle.hpp
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\blendmode.hpp
+	<SFML/Graphics/Export.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\circleshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\shape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\drawable.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\renderstates.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/Transform.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\transform.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\rect.hpp
+	<SFML/System/Vector2.hpp>
+	<algorithm>
+	<SFML/Graphics/Rect.inl>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\rect.inl
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\transformable.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Transform.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\vertexarray.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<vector>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\vertex.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\color.hpp
+	<SFML/Graphics/Export.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\primitivetype.hpp
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\convexshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+	<vector>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\font.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Glyph.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/String.hpp>
+	<map>
+	<string>
+	<vector>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\glyph.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\texture.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Image.hpp>
+	<SFML/Window/GlResource.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\image.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<string>
+	<vector>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\rectangleshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\rendertarget.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/View.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\view.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\rendertexture.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Window/ContextSettings.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\renderwindow.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Graphics/Image.hpp>
+	<SFML/Window/Window.hpp>
+	<string>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\shader.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Glsl.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/Vector3.hpp>
+	<map>
+	<string>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\glsl.hpp
+	<SFML/Graphics/Transform.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/Vector3.hpp>
+	<SFML/Graphics/Glsl.inl>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\glsl.inl
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\sprite.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/Graphics/Rect.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\text.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/Font.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/System/String.hpp>
+	<string>
+	<vector>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\graphics\vertexbuffer.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Window/GlResource.hpp>
+
+1753064782 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\soundmanager.h
+	<SFML/Audio.hpp>
+	<string>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\audio.hpp
+	<SFML/System.hpp>
+	<SFML/Audio/InputSoundFile.hpp>
+	<SFML/Audio/Listener.hpp>
+	<SFML/Audio/Music.hpp>
+	<SFML/Audio/OutputSoundFile.hpp>
+	<SFML/Audio/Sound.hpp>
+	<SFML/Audio/SoundBuffer.hpp>
+	<SFML/Audio/SoundBufferRecorder.hpp>
+	<SFML/Audio/SoundFileFactory.hpp>
+	<SFML/Audio/SoundFileReader.hpp>
+	<SFML/Audio/SoundFileWriter.hpp>
+	<SFML/Audio/SoundRecorder.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<SFML/Audio/SoundStream.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\audio\inputsoundfile.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Time.hpp>
+	<string>
+	<algorithm>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\audio\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\audio\listener.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/System/Vector3.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\audio\music.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundStream.hpp>
+	<SFML/Audio/InputSoundFile.hpp>
+	<SFML/System/Mutex.hpp>
+	<SFML/System/Time.hpp>
+	<string>
+	<vector>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\audio\soundstream.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<SFML/System/Thread.hpp>
+	<SFML/System/Time.hpp>
+	<SFML/System/Mutex.hpp>
+	<cstdlib>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\audio\soundsource.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/AlResource.hpp>
+	<SFML/System/Vector3.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\audio\alresource.hpp
+	<SFML/Audio/Export.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\audio\outputsoundfile.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<string>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\audio\sound.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<SFML/System/Time.hpp>
+	<cstdlib>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\audio\soundbuffer.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/AlResource.hpp>
+	<SFML/System/Time.hpp>
+	<string>
+	<vector>
+	<set>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\audio\soundbufferrecorder.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundBuffer.hpp>
+	<SFML/Audio/SoundRecorder.hpp>
+	<vector>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\audio\soundrecorder.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/AlResource.hpp>
+	<SFML/System/Thread.hpp>
+	<SFML/System/Time.hpp>
+	<vector>
+	<string>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\audio\soundfilefactory.hpp
+	<SFML/Audio/Export.hpp>
+	<string>
+	<vector>
+	<SFML/Audio/SoundFileFactory.inl>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\audio\soundfilefactory.inl
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\audio\soundfilereader.hpp
+	<SFML/Audio/Export.hpp>
+	<string>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\sfml\include\sfml\audio\soundfilewriter.hpp
+	<SFML/Audio/Export.hpp>
+	<string>
+
+1750953608 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\entitymanager.h
+	<vector>
+	"Entity.h"
+	<SFML/Graphics.hpp>
+
+1750954386 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\entity.h
+	<SFML/Graphics.hpp>
+
+1751049870 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\proyectil.h
+	"Entity.h"
+
+1750956624 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\boss.cpp
+	"Boss.h"
+	<cmath>
+
+1750959854 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\boss.h
+	"Entity.h"
+	"EntityManager.h"
+	"Enemigo.h"
+
+1750959738 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\enemigo.h
+	"Entity.h"
+	"EntityManager.h"
+
+1750876658 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\chunkmanager.cpp
+	<iostream>
+	"ChunkManager.h"
+	<cmath>
+	<cstdlib>
+
+1750876074 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\chunkmanager.h
+	<SFML/Graphics.hpp>
+	<map>
+	<vector>
+	"TileMap.h"
+
+1753064642 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\tilemap.h
+	<SFML/Graphics.hpp>
+
+1751050788 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\collisionmanager.cpp
+	"CollisionManager.h"
+	"SoundManager.h"
+	<iostream>
+	<cmath>
+
+1750959940 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\collisionmanager.h
+	"EntityManager.h"
+	"Personaje.h"
+	"Enemigo.h"
+	"PocionDeVida.h"
+	"GemaDeExperiencia.h"
+	"Boss.h"
+	"SoundManager.h"
+
+1753118064 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\personaje.h
+	"Entity.h"
+	"Arma.h"
+	<SFML/Graphics.hpp>
+
+1751070900 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\savedata.h
+	<string>
+	<cstring>
+
+1750215802 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\pociondevida.h
+	"Entity.h"
+
+1750216078 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\gemadeexperiencia.h
+	"Entity.h"
+
+1750959738 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\enemigo.cpp
+	"Enemigo.h"
+	<cmath>
+
+1750975280 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\entity.cpp
+	"Entity.h"
+
+1751049870 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\entitymanager.cpp
+	"EntityManager.h"
+	"Enemigo.h"
+	"Boss.h"
+	"PocionDeVida.h"
+	"GemaDeExperiencia.h"
+	"Proyectil.h"
+	<cmath>
+
+1750902030 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\gemadeexperiencia.cpp
+	"GemaDeExperiencia.h"
+	<cmath>
+
+1750953610 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\hud.cpp
+	"HUD.h"
+	<sstream>
+
+1750951646 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\hud.h
+	<SFML/Graphics.hpp>
+	"Personaje.h"
+
+1753118133 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\personaje.cpp
+	"Personaje.h"
+	<SFML/Window/Keyboard.hpp>
+	<iostream>
+
+1750887606 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\pociondevida.cpp
+	"PocionDeVida.h"
+	<cmath>
+
+1751049870 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\proyectil.cpp
+	"Proyectil.h"
+	<cmath>
+
+1751054310 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\savedata.cpp
+	"SaveData.h"
+	<iostream>
+
+1751071012 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\savesystem.cpp
+	"SaveSystem.h"
+	<fstream>
+
+1751071016 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\savesystem.h
+	<string>
+	"SaveData.h"
+
+1753064748 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\soundmanager.cpp
+	"SoundManager.h"
+	"Personaje.h"
+	<stdexcept>
+	<iostream>
+
+1753064607 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\tilemap.cpp
+	"TileMap.h"
+	<iostream>
+
+1753067982 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\archivo.cpp
+	"Archivo.h"
+	<iostream>
+	<cstring>
+
+1753067912 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\archivo.h
+	"RegistroRanking.h"
+	<string>
+	<cstdio>
+
+1753070258 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\registroranking.h
+	<string>
+
+1753117962 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\gameplay.cpp
+	"Gameplay.h"
+	<cmath>
+	<iostream>
+	"Personaje.h"
+	"SoundManager.h"
+	"rankingManager.h"
+	"Archivo.h"
+	"RegistroRanking.h"
+
+1753117984 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\gameplay.h
+	<SFML/Graphics.hpp>
+	"ChunkManager.h"
+	"HUD.h"
+	"Personaje.h"
+	"PauseMenu.h"
+	"EntityManager.h"
+	"CollisionManager.h"
+	"SoundManager.h"
+	"Arma.h"
+	"iostream"
+	"rankingManager.h"
+	"Archivo.h"
+	"Menu.h"
+
+1753061077 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\pausemenu.h
+	<SFML/Graphics.hpp>
+	"SoundManager.h"
+
+1753066019 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\rankingmanager.h
+	"RegistroRanking.h"
+	"Archivo.h"
+
+1753068403 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\rankingmanager.cpp
+	"rankingManager.h"
+	<iostream>
+	<algorithm>
+	<vector>
+	<cstring>
+	<cctype>
+
+1753070258 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\registroranking.cpp
+	"RegistroRanking.h"
+	"Personaje.h"
+	<cstring>
+	<iostream>
+
+1753064042 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\include\menu.h
+	<SFML/Graphics.hpp>
+	"SoundManager.h"
+	<iostream>
+
+1753118197 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\pausemenu.cpp
+	"PauseMenu.h"
+	"RegistroRanking.h"
+	"Archivo.h"
+	"iostream"
+
+1753069296 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\src\menu.cpp
+	"Menu.h"
+	"SoundManager.h"
+	"RegistroRanking.h"
+	"Archivo.h"
+	<SFML/System.hpp>
+	<SFML/Graphics.hpp>
+
+1753118304 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\pruebajuegosuv_ult\main.cpp
+	<SFML/Graphics.hpp>
+	<memory>
+	<iostream>
+	<string>
+	<cstring>
+	"Menu.h"
+	"Gameplay.h"
+	"SoundManager.h"
+	"RegistroRanking.h"
+	"Archivo.h"
+	"rankingManager.h"
+
+1753144738 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\main.cpp
+	<SFML/Graphics.hpp>
+	<memory>
+	<iostream>
+	<string>
+	<cstring>
+	"Menu.h"
+	"Gameplay.h"
+	"SoundManager.h"
+	"RegistroRanking.h"
+	"Archivo.h"
+	"rankingManager.h"
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics.hpp
+	<SFML/Window.hpp>
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/CircleShape.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/ConvexShape.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Font.hpp>
+	<SFML/Graphics/Glyph.hpp>
+	<SFML/Graphics/Image.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/RectangleShape.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Graphics/RenderTexture.hpp>
+	<SFML/Graphics/RenderWindow.hpp>
+	<SFML/Graphics/Shader.hpp>
+	<SFML/Graphics/Shape.hpp>
+	<SFML/Graphics/Sprite.hpp>
+	<SFML/Graphics/Text.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/Graphics/VertexBuffer.hpp>
+	<SFML/Graphics/View.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\window.hpp
+	<SFML/System.hpp>
+	<SFML/Window/Clipboard.hpp>
+	<SFML/Window/Context.hpp>
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/Window/Cursor.hpp>
+	<SFML/Window/Event.hpp>
+	<SFML/Window/Joystick.hpp>
+	<SFML/Window/Keyboard.hpp>
+	<SFML/Window/Mouse.hpp>
+	<SFML/Window/Sensor.hpp>
+	<SFML/Window/Touch.hpp>
+	<SFML/Window/VideoMode.hpp>
+	<SFML/Window/Window.hpp>
+	<SFML/Window/WindowHandle.hpp>
+	<SFML/Window/WindowStyle.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Clock.hpp>
+	<SFML/System/Err.hpp>
+	<SFML/System/FileInputStream.hpp>
+	<SFML/System/InputStream.hpp>
+	<SFML/System/Lock.hpp>
+	<SFML/System/MemoryInputStream.hpp>
+	<SFML/System/Mutex.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Sleep.hpp>
+	<SFML/System/String.hpp>
+	<SFML/System/Thread.hpp>
+	<SFML/System/ThreadLocal.hpp>
+	<SFML/System/ThreadLocalPtr.hpp>
+	<SFML/System/Time.hpp>
+	<SFML/System/Utf.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/Vector3.hpp>
+
+1539635488 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\config.hpp
+	"TargetConditionals.h"
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\clock.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Time.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\time.hpp
+	<SFML/System/Export.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\err.hpp
+	<SFML/System/Export.hpp>
+	<ostream>
+
+1539635488 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\fileinputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Export.hpp>
+	<SFML/System/InputStream.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<cstdio>
+	<string>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\inputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Export.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\noncopyable.hpp
+	<SFML/System/Export.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\lock.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\memoryinputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/InputStream.hpp>
+	<SFML/System/Export.hpp>
+	<cstdlib>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\mutex.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\sleep.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Time.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\string.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Utf.hpp>
+	<iterator>
+	<locale>
+	<string>
+	<SFML/System/String.inl>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\utf.hpp
+	<SFML/Config.hpp>
+	<algorithm>
+	<locale>
+	<string>
+	<cstdlib>
+	<SFML/System/Utf.inl>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\utf.inl
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\string.inl
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\thread.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<cstdlib>
+	<SFML/System/Thread.inl>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\thread.inl
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\threadlocal.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<cstdlib>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\threadlocalptr.hpp
+	<SFML/System/ThreadLocal.hpp>
+	<SFML/System/ThreadLocalPtr.inl>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\threadlocalptr.inl
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\vector2.hpp
+	<SFML/System/Vector2.inl>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\vector2.inl
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\vector3.hpp
+	<SFML/System/Vector3.inl>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\system\vector3.inl
+
+1539635488 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\window\clipboard.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/String.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\window\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\window\context.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\window\glresource.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\window\contextsettings.hpp
+	<SFML/Config.hpp>
+
+1539635488 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\window\cursor.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\window\event.hpp
+	<SFML/Config.hpp>
+	<SFML/Window/Joystick.hpp>
+	<SFML/Window/Keyboard.hpp>
+	<SFML/Window/Mouse.hpp>
+	<SFML/Window/Sensor.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\window\joystick.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/String.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\window\keyboard.hpp
+	<SFML/Window/Export.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\window\mouse.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\window\sensor.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector3.hpp>
+	<SFML/System/Time.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\window\touch.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\window\videomode.hpp
+	<SFML/Window/Export.hpp>
+	<vector>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\window\window.hpp
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/Window/Cursor.hpp>
+	<SFML/Window/Export.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/Window/VideoMode.hpp>
+	<SFML/Window/WindowHandle.hpp>
+	<SFML/Window/WindowStyle.hpp>
+	<SFML/System/Clock.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/String.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\window\windowhandle.hpp
+	<SFML/Config.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\window\windowstyle.hpp
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\blendmode.hpp
+	<SFML/Graphics/Export.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\circleshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\shape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\drawable.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\renderstates.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/Transform.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\transform.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\rect.hpp
+	<SFML/System/Vector2.hpp>
+	<algorithm>
+	<SFML/Graphics/Rect.inl>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\rect.inl
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\transformable.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Transform.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\vertexarray.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<vector>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\vertex.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\color.hpp
+	<SFML/Graphics/Export.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\primitivetype.hpp
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\convexshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+	<vector>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\font.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Glyph.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/String.hpp>
+	<map>
+	<string>
+	<vector>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\glyph.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\texture.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Image.hpp>
+	<SFML/Window/GlResource.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\image.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<string>
+	<vector>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\rectangleshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\rendertarget.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/View.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\view.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\rendertexture.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Window/ContextSettings.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\renderwindow.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Graphics/Image.hpp>
+	<SFML/Window/Window.hpp>
+	<string>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\shader.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Glsl.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/Vector3.hpp>
+	<map>
+	<string>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\glsl.hpp
+	<SFML/Graphics/Transform.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/Vector3.hpp>
+	<SFML/Graphics/Glsl.inl>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\glsl.inl
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\sprite.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/Graphics/Rect.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\text.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/Font.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/System/String.hpp>
+	<string>
+	<vector>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\graphics\vertexbuffer.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Window/GlResource.hpp>
+
+1753302576 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\include\menu.h
+	<SFML/Graphics.hpp>
+	"SoundManager.h"
+	<iostream>
+	<string>
+
+1753064782 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\include\soundmanager.h
+	<SFML/Audio.hpp>
+	<string>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\audio.hpp
+	<SFML/System.hpp>
+	<SFML/Audio/InputSoundFile.hpp>
+	<SFML/Audio/Listener.hpp>
+	<SFML/Audio/Music.hpp>
+	<SFML/Audio/OutputSoundFile.hpp>
+	<SFML/Audio/Sound.hpp>
+	<SFML/Audio/SoundBuffer.hpp>
+	<SFML/Audio/SoundBufferRecorder.hpp>
+	<SFML/Audio/SoundFileFactory.hpp>
+	<SFML/Audio/SoundFileReader.hpp>
+	<SFML/Audio/SoundFileWriter.hpp>
+	<SFML/Audio/SoundRecorder.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<SFML/Audio/SoundStream.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\audio\inputsoundfile.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Time.hpp>
+	<string>
+	<algorithm>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\audio\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\audio\listener.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/System/Vector3.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\audio\music.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundStream.hpp>
+	<SFML/Audio/InputSoundFile.hpp>
+	<SFML/System/Mutex.hpp>
+	<SFML/System/Time.hpp>
+	<string>
+	<vector>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\audio\soundstream.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<SFML/System/Thread.hpp>
+	<SFML/System/Time.hpp>
+	<SFML/System/Mutex.hpp>
+	<cstdlib>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\audio\soundsource.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/AlResource.hpp>
+	<SFML/System/Vector3.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\audio\alresource.hpp
+	<SFML/Audio/Export.hpp>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\audio\outputsoundfile.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<string>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\audio\sound.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<SFML/System/Time.hpp>
+	<cstdlib>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\audio\soundbuffer.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/AlResource.hpp>
+	<SFML/System/Time.hpp>
+	<string>
+	<vector>
+	<set>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\audio\soundbufferrecorder.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundBuffer.hpp>
+	<SFML/Audio/SoundRecorder.hpp>
+	<vector>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\audio\soundrecorder.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/AlResource.hpp>
+	<SFML/System/Thread.hpp>
+	<SFML/System/Time.hpp>
+	<vector>
+	<string>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\audio\soundfilefactory.hpp
+	<SFML/Audio/Export.hpp>
+	<string>
+	<vector>
+	<SFML/Audio/SoundFileFactory.inl>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\audio\soundfilefactory.inl
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\audio\soundfilereader.hpp
+	<SFML/Audio/Export.hpp>
+	<string>
+
+1525812018 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\sfml\include\sfml\audio\soundfilewriter.hpp
+	<SFML/Audio/Export.hpp>
+	<string>
+
+1753294713 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\include\gameplay.h
+	<SFML/Graphics.hpp>
+	"ChunkManager.h"
+	"HUD.h"
+	"Personaje.h"
+	"PauseMenu.h"
+	"EntityManager.h"
+	"CollisionManager.h"
+	"SoundManager.h"
+	"Arma.h"
+	"iostream"
+	"rankingManager.h"
+	"Archivo.h"
+	"Menu.h"
+
+1750876074 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\include\chunkmanager.h
+	<SFML/Graphics.hpp>
+	<map>
+	<vector>
+	"TileMap.h"
+
+1753064642 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\include\tilemap.h
+	<SFML/Graphics.hpp>
+
+1750951646 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\include\hud.h
+	<SFML/Graphics.hpp>
+	"Personaje.h"
+
+1753118064 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\include\personaje.h
+	"Entity.h"
+	"Arma.h"
+	<SFML/Graphics.hpp>
+
+1750954386 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\include\entity.h
+	<SFML/Graphics.hpp>
+
+1751049870 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\include\arma.h
+	<SFML/Graphics.hpp>
+	"SoundManager.h"
+	"EntityManager.h"
+	"Proyectil.h"
+
+1750953608 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\include\entitymanager.h
+	<vector>
+	"Entity.h"
+	<SFML/Graphics.hpp>
+
+1751049870 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\include\proyectil.h
+	"Entity.h"
+
+1753061077 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\include\pausemenu.h
+	<SFML/Graphics.hpp>
+	"SoundManager.h"
+
+1750959940 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\include\collisionmanager.h
+	"EntityManager.h"
+	"Personaje.h"
+	"Enemigo.h"
+	"PocionDeVida.h"
+	"GemaDeExperiencia.h"
+	"Boss.h"
+	"SoundManager.h"
+
+1750959738 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\include\enemigo.h
+	"Entity.h"
+	"EntityManager.h"
+
+1750215802 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\include\pociondevida.h
+	"Entity.h"
+
+1750216078 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\include\gemadeexperiencia.h
+	"Entity.h"
+
+1750959854 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\include\boss.h
+	"Entity.h"
+	"EntityManager.h"
+	"Enemigo.h"
+
+1753130744 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\include\rankingmanager.h
+	"RegistroRanking.h"
+	"Archivo.h"
+	<SFML/Graphics.hpp>
+
+1753301700 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\include\registroranking.h
+	<string>
+	<cstring>
+	"Personaje.h"
+
+1753067912 c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\include\archivo.h
+	"RegistroRanking.h"
+	<string>
+	<cstdio>
+
+1753296514 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\src\archivo.cpp
+	"Archivo.h"
+	<iostream>
+	<cstring>
+
+1751049870 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\src\arma.cpp
+	"Arma.h"
+	<cmath>
+	<stdexcept>
+
+1750956624 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\src\boss.cpp
+	"Boss.h"
+	<cmath>
+
+1750876658 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\src\chunkmanager.cpp
+	<iostream>
+	"ChunkManager.h"
+	<cmath>
+	<cstdlib>
+
+1753129877 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\src\collisionmanager.cpp
+	"CollisionManager.h"
+	"SoundManager.h"
+	<iostream>
+	<cmath>
+
+1750959738 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\src\enemigo.cpp
+	"Enemigo.h"
+	<cmath>
+
+1750975280 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\src\entity.cpp
+	"Entity.h"
+
+1751049870 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\src\entitymanager.cpp
+	"EntityManager.h"
+	"Enemigo.h"
+	"Boss.h"
+	"PocionDeVida.h"
+	"GemaDeExperiencia.h"
+	"Proyectil.h"
+	<cmath>
+
+1753131376 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\src\gameplay.cpp
+	"Gameplay.h"
+	<cmath>
+	<iostream>
+	"Personaje.h"
+	"SoundManager.h"
+	"rankingManager.h"
+	"Archivo.h"
+	"RegistroRanking.h"
+
+1750902030 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\src\gemadeexperiencia.cpp
+	"GemaDeExperiencia.h"
+	<cmath>
+
+1750953610 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\src\hud.cpp
+	"HUD.h"
+	<sstream>
+
+1753302558 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\src\menu.cpp
+	"Menu.h"
+	"SoundManager.h"
+	"RegistroRanking.h"
+	"Archivo.h"
+	<SFML/System.hpp>
+	<SFML/Graphics.hpp>
+
+1753118197 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\src\pausemenu.cpp
+	"PauseMenu.h"
+	"RegistroRanking.h"
+	"Archivo.h"
+	"iostream"
+
+1753118133 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\src\personaje.cpp
+	"Personaje.h"
+	<SFML/Window/Keyboard.hpp>
+	<iostream>
+
+1750887606 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\src\pociondevida.cpp
+	"PocionDeVida.h"
+	<cmath>
+
+1751049870 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\src\proyectil.cpp
+	"Proyectil.h"
+	<cmath>
+
+1753296643 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\src\rankingmanager.cpp
+	"rankingManager.h"
+	<iostream>
+	<algorithm>
+	<vector>
+	<cstring>
+	<cctype>
+
+1753301397 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\src\registroranking.cpp
+	"RegistroRanking.h"
+	"Personaje.h"
+	<cstring>
+	<iostream>
+	<string>
+
+1753064748 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\src\soundmanager.cpp
+	"SoundManager.h"
+	"Personaje.h"
+	<stdexcept>
+	<iostream>
+
+1753064607 source:c:\users\herna\downloads\pruebajuegosuv_ultimo_con_ranking\pruebajuegosuv_ult\src\tilemap.cpp
+	"TileMap.h"
+	<iostream>
+
+1753731378 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\main.cpp
+	<SFML/Graphics.hpp>
+	<memory>
+	<iostream>
+	<string>
+	<cstring>
+	"Menu.h"
+	"Gameplay.h"
+	"SoundManager.h"
+	"RegistroRanking.h"
+	"Archivo.h"
+	"rankingManager.h"
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics.hpp
+	<SFML/Window.hpp>
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/CircleShape.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/ConvexShape.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Font.hpp>
+	<SFML/Graphics/Glyph.hpp>
+	<SFML/Graphics/Image.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/RectangleShape.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Graphics/RenderTexture.hpp>
+	<SFML/Graphics/RenderWindow.hpp>
+	<SFML/Graphics/Shader.hpp>
+	<SFML/Graphics/Shape.hpp>
+	<SFML/Graphics/Sprite.hpp>
+	<SFML/Graphics/Text.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/Graphics/VertexBuffer.hpp>
+	<SFML/Graphics/View.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\window.hpp
+	<SFML/System.hpp>
+	<SFML/Window/Clipboard.hpp>
+	<SFML/Window/Context.hpp>
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/Window/Cursor.hpp>
+	<SFML/Window/Event.hpp>
+	<SFML/Window/Joystick.hpp>
+	<SFML/Window/Keyboard.hpp>
+	<SFML/Window/Mouse.hpp>
+	<SFML/Window/Sensor.hpp>
+	<SFML/Window/Touch.hpp>
+	<SFML/Window/VideoMode.hpp>
+	<SFML/Window/Window.hpp>
+	<SFML/Window/WindowHandle.hpp>
+	<SFML/Window/WindowStyle.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Clock.hpp>
+	<SFML/System/Err.hpp>
+	<SFML/System/FileInputStream.hpp>
+	<SFML/System/InputStream.hpp>
+	<SFML/System/Lock.hpp>
+	<SFML/System/MemoryInputStream.hpp>
+	<SFML/System/Mutex.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Sleep.hpp>
+	<SFML/System/String.hpp>
+	<SFML/System/Thread.hpp>
+	<SFML/System/ThreadLocal.hpp>
+	<SFML/System/ThreadLocalPtr.hpp>
+	<SFML/System/Time.hpp>
+	<SFML/System/Utf.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/Vector3.hpp>
+
+1539635488 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\config.hpp
+	"TargetConditionals.h"
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\clock.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Time.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\time.hpp
+	<SFML/System/Export.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\err.hpp
+	<SFML/System/Export.hpp>
+	<ostream>
+
+1539635488 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\fileinputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Export.hpp>
+	<SFML/System/InputStream.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<cstdio>
+	<string>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\inputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Export.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\noncopyable.hpp
+	<SFML/System/Export.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\lock.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\memoryinputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/InputStream.hpp>
+	<SFML/System/Export.hpp>
+	<cstdlib>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\mutex.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\sleep.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Time.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\string.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Utf.hpp>
+	<iterator>
+	<locale>
+	<string>
+	<SFML/System/String.inl>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\utf.hpp
+	<SFML/Config.hpp>
+	<algorithm>
+	<locale>
+	<string>
+	<cstdlib>
+	<SFML/System/Utf.inl>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\utf.inl
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\string.inl
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\thread.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<cstdlib>
+	<SFML/System/Thread.inl>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\thread.inl
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\threadlocal.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<cstdlib>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\threadlocalptr.hpp
+	<SFML/System/ThreadLocal.hpp>
+	<SFML/System/ThreadLocalPtr.inl>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\threadlocalptr.inl
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\vector2.hpp
+	<SFML/System/Vector2.inl>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\vector2.inl
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\vector3.hpp
+	<SFML/System/Vector3.inl>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\system\vector3.inl
+
+1539635488 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\window\clipboard.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/String.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\window\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\window\context.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\window\glresource.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\window\contextsettings.hpp
+	<SFML/Config.hpp>
+
+1539635488 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\window\cursor.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\window\event.hpp
+	<SFML/Config.hpp>
+	<SFML/Window/Joystick.hpp>
+	<SFML/Window/Keyboard.hpp>
+	<SFML/Window/Mouse.hpp>
+	<SFML/Window/Sensor.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\window\joystick.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/String.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\window\keyboard.hpp
+	<SFML/Window/Export.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\window\mouse.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\window\sensor.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector3.hpp>
+	<SFML/System/Time.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\window\touch.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\window\videomode.hpp
+	<SFML/Window/Export.hpp>
+	<vector>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\window\window.hpp
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/Window/Cursor.hpp>
+	<SFML/Window/Export.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/Window/VideoMode.hpp>
+	<SFML/Window/WindowHandle.hpp>
+	<SFML/Window/WindowStyle.hpp>
+	<SFML/System/Clock.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/String.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\window\windowhandle.hpp
+	<SFML/Config.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\window\windowstyle.hpp
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\blendmode.hpp
+	<SFML/Graphics/Export.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\circleshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\shape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\drawable.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\renderstates.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/Transform.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\transform.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\rect.hpp
+	<SFML/System/Vector2.hpp>
+	<algorithm>
+	<SFML/Graphics/Rect.inl>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\rect.inl
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\transformable.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Transform.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\vertexarray.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<vector>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\vertex.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\color.hpp
+	<SFML/Graphics/Export.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\primitivetype.hpp
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\convexshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+	<vector>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\font.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Glyph.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/String.hpp>
+	<map>
+	<string>
+	<vector>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\glyph.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\texture.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Image.hpp>
+	<SFML/Window/GlResource.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\image.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<string>
+	<vector>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\rectangleshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\rendertarget.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/View.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\view.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\rendertexture.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Window/ContextSettings.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\renderwindow.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Graphics/Image.hpp>
+	<SFML/Window/Window.hpp>
+	<string>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\shader.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Glsl.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/Vector3.hpp>
+	<map>
+	<string>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\glsl.hpp
+	<SFML/Graphics/Transform.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/Vector3.hpp>
+	<SFML/Graphics/Glsl.inl>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\glsl.inl
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\sprite.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/Graphics/Rect.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\text.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/Font.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/System/String.hpp>
+	<string>
+	<vector>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\graphics\vertexbuffer.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Window/GlResource.hpp>
+
+1753302588 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\include\menu.h
+	<SFML/Graphics.hpp>
+	"SoundManager.h"
+	<iostream>
+
+1753064782 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\include\soundmanager.h
+	<SFML/Audio.hpp>
+	<string>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\audio.hpp
+	<SFML/System.hpp>
+	<SFML/Audio/InputSoundFile.hpp>
+	<SFML/Audio/Listener.hpp>
+	<SFML/Audio/Music.hpp>
+	<SFML/Audio/OutputSoundFile.hpp>
+	<SFML/Audio/Sound.hpp>
+	<SFML/Audio/SoundBuffer.hpp>
+	<SFML/Audio/SoundBufferRecorder.hpp>
+	<SFML/Audio/SoundFileFactory.hpp>
+	<SFML/Audio/SoundFileReader.hpp>
+	<SFML/Audio/SoundFileWriter.hpp>
+	<SFML/Audio/SoundRecorder.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<SFML/Audio/SoundStream.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\audio\inputsoundfile.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Time.hpp>
+	<string>
+	<algorithm>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\audio\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\audio\listener.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/System/Vector3.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\audio\music.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundStream.hpp>
+	<SFML/Audio/InputSoundFile.hpp>
+	<SFML/System/Mutex.hpp>
+	<SFML/System/Time.hpp>
+	<string>
+	<vector>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\audio\soundstream.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<SFML/System/Thread.hpp>
+	<SFML/System/Time.hpp>
+	<SFML/System/Mutex.hpp>
+	<cstdlib>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\audio\soundsource.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/AlResource.hpp>
+	<SFML/System/Vector3.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\audio\alresource.hpp
+	<SFML/Audio/Export.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\audio\outputsoundfile.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<string>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\audio\sound.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<SFML/System/Time.hpp>
+	<cstdlib>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\audio\soundbuffer.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/AlResource.hpp>
+	<SFML/System/Time.hpp>
+	<string>
+	<vector>
+	<set>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\audio\soundbufferrecorder.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundBuffer.hpp>
+	<SFML/Audio/SoundRecorder.hpp>
+	<vector>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\audio\soundrecorder.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/AlResource.hpp>
+	<SFML/System/Thread.hpp>
+	<SFML/System/Time.hpp>
+	<vector>
+	<string>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\audio\soundfilefactory.hpp
+	<SFML/Audio/Export.hpp>
+	<string>
+	<vector>
+	<SFML/Audio/SoundFileFactory.inl>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\audio\soundfilefactory.inl
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\audio\soundfilereader.hpp
+	<SFML/Audio/Export.hpp>
+	<string>
+
+1525812018 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\sfml\include\sfml\audio\soundfilewriter.hpp
+	<SFML/Audio/Export.hpp>
+	<string>
+
+1753294713 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\include\gameplay.h
+	<SFML/Graphics.hpp>
+	"ChunkManager.h"
+	"HUD.h"
+	"Personaje.h"
+	"PauseMenu.h"
+	"EntityManager.h"
+	"CollisionManager.h"
+	"SoundManager.h"
+	"Arma.h"
+	"iostream"
+	"rankingManager.h"
+	"Archivo.h"
+	"Menu.h"
+
+1750876074 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\include\chunkmanager.h
+	<SFML/Graphics.hpp>
+	<map>
+	<vector>
+	"TileMap.h"
+
+1753064642 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\include\tilemap.h
+	<SFML/Graphics.hpp>
+
+1750951646 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\include\hud.h
+	<SFML/Graphics.hpp>
+	"Personaje.h"
+
+1753118064 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\include\personaje.h
+	"Entity.h"
+	"Arma.h"
+	<SFML/Graphics.hpp>
+
+1750954386 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\include\entity.h
+	<SFML/Graphics.hpp>
+
+1751049870 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\include\arma.h
+	<SFML/Graphics.hpp>
+	"SoundManager.h"
+	"EntityManager.h"
+	"Proyectil.h"
+
+1750953608 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\include\entitymanager.h
+	<vector>
+	"Entity.h"
+	<SFML/Graphics.hpp>
+
+1751049870 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\include\proyectil.h
+	"Entity.h"
+
+1753061077 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\include\pausemenu.h
+	<SFML/Graphics.hpp>
+	"SoundManager.h"
+
+1750959940 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\include\collisionmanager.h
+	"EntityManager.h"
+	"Personaje.h"
+	"Enemigo.h"
+	"PocionDeVida.h"
+	"GemaDeExperiencia.h"
+	"Boss.h"
+	"SoundManager.h"
+
+1750959738 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\include\enemigo.h
+	"Entity.h"
+	"EntityManager.h"
+
+1750215802 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\include\pociondevida.h
+	"Entity.h"
+
+1750216078 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\include\gemadeexperiencia.h
+	"Entity.h"
+
+1750959854 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\include\boss.h
+	"Entity.h"
+	"EntityManager.h"
+	"Enemigo.h"
+
+1753130744 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\include\rankingmanager.h
+	"RegistroRanking.h"
+	"Archivo.h"
+	<SFML/Graphics.hpp>
+
+1753303167 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\include\registroranking.h
+	<string>
+	<cstring>
+	"Personaje.h"
+
+1753067912 c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\include\archivo.h
+	"RegistroRanking.h"
+	<string>
+	<cstdio>
+
+1751049870 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\src\arma.cpp
+	"Arma.h"
+	<cmath>
+	<stdexcept>
+
+1750956624 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\src\boss.cpp
+	"Boss.h"
+	<cmath>
+
+1750876658 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\src\chunkmanager.cpp
+	<iostream>
+	"ChunkManager.h"
+	<cmath>
+	<cstdlib>
+
+1753129877 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\src\collisionmanager.cpp
+	"CollisionManager.h"
+	"SoundManager.h"
+	<iostream>
+	<cmath>
+
+1750959738 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\src\enemigo.cpp
+	"Enemigo.h"
+	<cmath>
+
+1750975280 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\src\entity.cpp
+	"Entity.h"
+
+1751049870 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\src\entitymanager.cpp
+	"EntityManager.h"
+	"Enemigo.h"
+	"Boss.h"
+	"PocionDeVida.h"
+	"GemaDeExperiencia.h"
+	"Proyectil.h"
+	<cmath>
+
+1753728183 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\src\gameplay.cpp
+	"Gameplay.h"
+	<cmath>
+	<iostream>
+	"Personaje.h"
+	"SoundManager.h"
+	"rankingManager.h"
+	"Archivo.h"
+	"RegistroRanking.h"
+
+1750902030 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\src\gemadeexperiencia.cpp
+	"GemaDeExperiencia.h"
+	<cmath>
+
+1750953610 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\src\hud.cpp
+	"HUD.h"
+	<sstream>
+
+1753728183 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\src\menu.cpp
+	"Menu.h"
+	"SoundManager.h"
+	"RegistroRanking.h"
+	"Archivo.h"
+	<SFML/System.hpp>
+	<SFML/Graphics.hpp>
+
+1753118197 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\src\pausemenu.cpp
+	"PauseMenu.h"
+	"RegistroRanking.h"
+	"Archivo.h"
+	"iostream"
+
+1753118133 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\src\personaje.cpp
+	"Personaje.h"
+	<SFML/Window/Keyboard.hpp>
+	<iostream>
+
+1750887606 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\src\pociondevida.cpp
+	"PocionDeVida.h"
+	<cmath>
+
+1751049870 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\src\proyectil.cpp
+	"Proyectil.h"
+	<cmath>
+
+1753729155 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\src\rankingmanager.cpp
+	"rankingManager.h"
+	<iostream>
+	<algorithm>
+	<vector>
+	<cstring>
+	<cctype>
+
+1753064748 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\src\soundmanager.cpp
+	"SoundManager.h"
+	"Personaje.h"
+	<stdexcept>
+	<iostream>
+
+1753728183 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\src\tilemap.cpp
+	"TileMap.h"
+	<iostream>
+
+1753729155 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\src\archivo.cpp
+	"Archivo.h"
+	<iostream>
+	<cstring>
+
+1753730692 source:c:\users\herna\downloads\no te mueras archivos corregidos\pruebajuegosuv_ult\src\registroranking.cpp
+	"RegistroRanking.h"
+	"Personaje.h"
+	<cstring>
+	<iostream>
+	<string>
+
+1753731378 source:c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\main.cpp
+	<SFML/Graphics.hpp>
+	<memory>
+	<iostream>
+	<string>
+	<cstring>
+	"Menu.h"
+	"Gameplay.h"
+	"SoundManager.h"
+	"RegistroRanking.h"
+	"Archivo.h"
+	"rankingManager.h"
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics.hpp
+	<SFML/Window.hpp>
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/CircleShape.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/ConvexShape.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Font.hpp>
+	<SFML/Graphics/Glyph.hpp>
+	<SFML/Graphics/Image.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/RectangleShape.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Graphics/RenderTexture.hpp>
+	<SFML/Graphics/RenderWindow.hpp>
+	<SFML/Graphics/Shader.hpp>
+	<SFML/Graphics/Shape.hpp>
+	<SFML/Graphics/Sprite.hpp>
+	<SFML/Graphics/Text.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/Graphics/VertexBuffer.hpp>
+	<SFML/Graphics/View.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window.hpp
+	<SFML/System.hpp>
+	<SFML/Window/Clipboard.hpp>
+	<SFML/Window/Context.hpp>
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/Window/Cursor.hpp>
+	<SFML/Window/Event.hpp>
+	<SFML/Window/Joystick.hpp>
+	<SFML/Window/Keyboard.hpp>
+	<SFML/Window/Mouse.hpp>
+	<SFML/Window/Sensor.hpp>
+	<SFML/Window/Touch.hpp>
+	<SFML/Window/VideoMode.hpp>
+	<SFML/Window/Window.hpp>
+	<SFML/Window/WindowHandle.hpp>
+	<SFML/Window/WindowStyle.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Clock.hpp>
+	<SFML/System/Err.hpp>
+	<SFML/System/FileInputStream.hpp>
+	<SFML/System/InputStream.hpp>
+	<SFML/System/Lock.hpp>
+	<SFML/System/MemoryInputStream.hpp>
+	<SFML/System/Mutex.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Sleep.hpp>
+	<SFML/System/String.hpp>
+	<SFML/System/Thread.hpp>
+	<SFML/System/ThreadLocal.hpp>
+	<SFML/System/ThreadLocalPtr.hpp>
+	<SFML/System/Time.hpp>
+	<SFML/System/Utf.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/Vector3.hpp>
+
+1539635488 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\config.hpp
+	"TargetConditionals.h"
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\clock.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Time.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\time.hpp
+	<SFML/System/Export.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\err.hpp
+	<SFML/System/Export.hpp>
+	<ostream>
+
+1539635488 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\fileinputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Export.hpp>
+	<SFML/System/InputStream.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<cstdio>
+	<string>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\inputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Export.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\noncopyable.hpp
+	<SFML/System/Export.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\lock.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\memoryinputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/InputStream.hpp>
+	<SFML/System/Export.hpp>
+	<cstdlib>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\mutex.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\sleep.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Time.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\string.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Utf.hpp>
+	<iterator>
+	<locale>
+	<string>
+	<SFML/System/String.inl>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\utf.hpp
+	<SFML/Config.hpp>
+	<algorithm>
+	<locale>
+	<string>
+	<cstdlib>
+	<SFML/System/Utf.inl>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\utf.inl
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\string.inl
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\thread.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<cstdlib>
+	<SFML/System/Thread.inl>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\thread.inl
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\threadlocal.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<cstdlib>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\threadlocalptr.hpp
+	<SFML/System/ThreadLocal.hpp>
+	<SFML/System/ThreadLocalPtr.inl>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\threadlocalptr.inl
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\vector2.hpp
+	<SFML/System/Vector2.inl>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\vector2.inl
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\vector3.hpp
+	<SFML/System/Vector3.inl>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\vector3.inl
+
+1539635488 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\clipboard.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/String.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\context.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\glresource.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\contextsettings.hpp
+	<SFML/Config.hpp>
+
+1539635488 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\cursor.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\event.hpp
+	<SFML/Config.hpp>
+	<SFML/Window/Joystick.hpp>
+	<SFML/Window/Keyboard.hpp>
+	<SFML/Window/Mouse.hpp>
+	<SFML/Window/Sensor.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\joystick.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/String.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\keyboard.hpp
+	<SFML/Window/Export.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\mouse.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\sensor.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector3.hpp>
+	<SFML/System/Time.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\touch.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\videomode.hpp
+	<SFML/Window/Export.hpp>
+	<vector>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\window.hpp
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/Window/Cursor.hpp>
+	<SFML/Window/Export.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/Window/VideoMode.hpp>
+	<SFML/Window/WindowHandle.hpp>
+	<SFML/Window/WindowStyle.hpp>
+	<SFML/System/Clock.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/String.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\windowhandle.hpp
+	<SFML/Config.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\windowstyle.hpp
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\blendmode.hpp
+	<SFML/Graphics/Export.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\circleshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\shape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\drawable.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\renderstates.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/Transform.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\transform.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\rect.hpp
+	<SFML/System/Vector2.hpp>
+	<algorithm>
+	<SFML/Graphics/Rect.inl>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\rect.inl
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\transformable.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Transform.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\vertexarray.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<vector>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\vertex.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\color.hpp
+	<SFML/Graphics/Export.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\primitivetype.hpp
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\convexshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+	<vector>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\font.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Glyph.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/String.hpp>
+	<map>
+	<string>
+	<vector>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\glyph.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\texture.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Image.hpp>
+	<SFML/Window/GlResource.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\image.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<string>
+	<vector>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\rectangleshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\rendertarget.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/View.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\view.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\rendertexture.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Window/ContextSettings.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\renderwindow.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Graphics/Image.hpp>
+	<SFML/Window/Window.hpp>
+	<string>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\shader.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Glsl.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/Vector3.hpp>
+	<map>
+	<string>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\glsl.hpp
+	<SFML/Graphics/Transform.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/Vector3.hpp>
+	<SFML/Graphics/Glsl.inl>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\glsl.inl
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\sprite.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/Graphics/Rect.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\text.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/Font.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/System/String.hpp>
+	<string>
+	<vector>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\vertexbuffer.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Window/GlResource.hpp>
+
+1753302588 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\include\menu.h
+	<SFML/Graphics.hpp>
+	"SoundManager.h"
+	<iostream>
+
+1753064782 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\include\soundmanager.h
+	<SFML/Audio.hpp>
+	<string>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio.hpp
+	<SFML/System.hpp>
+	<SFML/Audio/InputSoundFile.hpp>
+	<SFML/Audio/Listener.hpp>
+	<SFML/Audio/Music.hpp>
+	<SFML/Audio/OutputSoundFile.hpp>
+	<SFML/Audio/Sound.hpp>
+	<SFML/Audio/SoundBuffer.hpp>
+	<SFML/Audio/SoundBufferRecorder.hpp>
+	<SFML/Audio/SoundFileFactory.hpp>
+	<SFML/Audio/SoundFileReader.hpp>
+	<SFML/Audio/SoundFileWriter.hpp>
+	<SFML/Audio/SoundRecorder.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<SFML/Audio/SoundStream.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\inputsoundfile.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Time.hpp>
+	<string>
+	<algorithm>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\listener.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/System/Vector3.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\music.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundStream.hpp>
+	<SFML/Audio/InputSoundFile.hpp>
+	<SFML/System/Mutex.hpp>
+	<SFML/System/Time.hpp>
+	<string>
+	<vector>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\soundstream.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<SFML/System/Thread.hpp>
+	<SFML/System/Time.hpp>
+	<SFML/System/Mutex.hpp>
+	<cstdlib>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\soundsource.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/AlResource.hpp>
+	<SFML/System/Vector3.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\alresource.hpp
+	<SFML/Audio/Export.hpp>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\outputsoundfile.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<string>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\sound.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<SFML/System/Time.hpp>
+	<cstdlib>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\soundbuffer.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/AlResource.hpp>
+	<SFML/System/Time.hpp>
+	<string>
+	<vector>
+	<set>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\soundbufferrecorder.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundBuffer.hpp>
+	<SFML/Audio/SoundRecorder.hpp>
+	<vector>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\soundrecorder.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/AlResource.hpp>
+	<SFML/System/Thread.hpp>
+	<SFML/System/Time.hpp>
+	<vector>
+	<string>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\soundfilefactory.hpp
+	<SFML/Audio/Export.hpp>
+	<string>
+	<vector>
+	<SFML/Audio/SoundFileFactory.inl>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\soundfilefactory.inl
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\soundfilereader.hpp
+	<SFML/Audio/Export.hpp>
+	<string>
+
+1525812018 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\soundfilewriter.hpp
+	<SFML/Audio/Export.hpp>
+	<string>
+
+1753294713 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\include\gameplay.h
+	<SFML/Graphics.hpp>
+	"ChunkManager.h"
+	"HUD.h"
+	"Personaje.h"
+	"PauseMenu.h"
+	"EntityManager.h"
+	"CollisionManager.h"
+	"SoundManager.h"
+	"Arma.h"
+	"iostream"
+	"rankingManager.h"
+	"Archivo.h"
+	"Menu.h"
+
+1750876074 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\include\chunkmanager.h
+	<SFML/Graphics.hpp>
+	<map>
+	<vector>
+	"TileMap.h"
+
+1753064642 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\include\tilemap.h
+	<SFML/Graphics.hpp>
+
+1750951646 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\include\hud.h
+	<SFML/Graphics.hpp>
+	"Personaje.h"
+
+1753118064 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\include\personaje.h
+	"Entity.h"
+	"Arma.h"
+	<SFML/Graphics.hpp>
+
+1750954386 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\include\entity.h
+	<SFML/Graphics.hpp>
+
+1751049870 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\include\arma.h
+	<SFML/Graphics.hpp>
+	"SoundManager.h"
+	"EntityManager.h"
+	"Proyectil.h"
+
+1750953608 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\include\entitymanager.h
+	<vector>
+	"Entity.h"
+	<SFML/Graphics.hpp>
+
+1751049870 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\include\proyectil.h
+	"Entity.h"
+
+1753061077 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\include\pausemenu.h
+	<SFML/Graphics.hpp>
+	"SoundManager.h"
+
+1750959940 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\include\collisionmanager.h
+	"EntityManager.h"
+	"Personaje.h"
+	"Enemigo.h"
+	"PocionDeVida.h"
+	"GemaDeExperiencia.h"
+	"Boss.h"
+	"SoundManager.h"
+
+1750959738 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\include\enemigo.h
+	"Entity.h"
+	"EntityManager.h"
+
+1750215802 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\include\pociondevida.h
+	"Entity.h"
+
+1750216078 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\include\gemadeexperiencia.h
+	"Entity.h"
+
+1750959854 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\include\boss.h
+	"Entity.h"
+	"EntityManager.h"
+	"Enemigo.h"
+
+1753130744 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\include\rankingmanager.h
+	"RegistroRanking.h"
+	"Archivo.h"
+	<SFML/Graphics.hpp>
+
+1753303167 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\include\registroranking.h
+	<string>
+	<cstring>
+	"Personaje.h"
+
+1753067912 c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\include\archivo.h
+	"RegistroRanking.h"
+	<string>
+	<cstdio>
+
+1751049870 source:c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\src\arma.cpp
+	"Arma.h"
+	<cmath>
+	<stdexcept>
+
+1750956624 source:c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\src\boss.cpp
+	"Boss.h"
+	<cmath>
+
+1753129877 source:c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\src\collisionmanager.cpp
+	"CollisionManager.h"
+	"SoundManager.h"
+	<iostream>
+	<cmath>
+
+1750959738 source:c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\src\enemigo.cpp
+	"Enemigo.h"
+	<cmath>
+
+1750975280 source:c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\src\entity.cpp
+	"Entity.h"
+
+1751049870 source:c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\src\entitymanager.cpp
+	"EntityManager.h"
+	"Enemigo.h"
+	"Boss.h"
+	"PocionDeVida.h"
+	"GemaDeExperiencia.h"
+	"Proyectil.h"
+	<cmath>
+
+1753728183 source:c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\src\gameplay.cpp
+	"Gameplay.h"
+	<cmath>
+	<iostream>
+	"Personaje.h"
+	"SoundManager.h"
+	"rankingManager.h"
+	"Archivo.h"
+	"RegistroRanking.h"
+
+1750902030 source:c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\src\gemadeexperiencia.cpp
+	"GemaDeExperiencia.h"
+	<cmath>
+
+1750953610 source:c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\src\hud.cpp
+	"HUD.h"
+	<sstream>
+
+1753728183 source:c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\src\menu.cpp
+	"Menu.h"
+	"SoundManager.h"
+	"RegistroRanking.h"
+	"Archivo.h"
+	<SFML/System.hpp>
+	<SFML/Graphics.hpp>
+
+1753118197 source:c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\src\pausemenu.cpp
+	"PauseMenu.h"
+	"RegistroRanking.h"
+	"Archivo.h"
+	"iostream"
+
+1753118133 source:c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\src\personaje.cpp
+	"Personaje.h"
+	<SFML/Window/Keyboard.hpp>
+	<iostream>
+
+1750887606 source:c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\src\pociondevida.cpp
+	"PocionDeVida.h"
+	<cmath>
+
+1751049870 source:c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\src\proyectil.cpp
+	"Proyectil.h"
+	<cmath>
+
+1753729155 source:c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\src\rankingmanager.cpp
+	"rankingManager.h"
+	<iostream>
+	<algorithm>
+	<vector>
+	<cstring>
+	<cctype>
+
+1753730692 source:c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\src\registroranking.cpp
+	"RegistroRanking.h"
+	"Personaje.h"
+	<cstring>
+	<iostream>
+	<string>
+
+1753064748 source:c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\src\soundmanager.cpp
+	"SoundManager.h"
+	"Personaje.h"
+	<stdexcept>
+	<iostream>
+
+1753728183 source:c:\users\herna\downloads\no te mueras elult\pruebajuegosuv_ult\src\tilemap.cpp
+	"TileMap.h"
+	<iostream>
+
+1753737035 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\main.cpp
+	<SFML/Graphics.hpp>
+	<iostream>
+	<string>
+	<cstring>
+	"Menu.h"
+	"Gameplay.h"
+	"SoundManager.h"
+	"RegistroRanking.h"
+	"Archivo.h"
+	"rankingManager.h"
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics.hpp
+	<SFML/Window.hpp>
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/CircleShape.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/ConvexShape.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Font.hpp>
+	<SFML/Graphics/Glyph.hpp>
+	<SFML/Graphics/Image.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/RectangleShape.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Graphics/RenderTexture.hpp>
+	<SFML/Graphics/RenderWindow.hpp>
+	<SFML/Graphics/Shader.hpp>
+	<SFML/Graphics/Shape.hpp>
+	<SFML/Graphics/Sprite.hpp>
+	<SFML/Graphics/Text.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/Graphics/VertexBuffer.hpp>
+	<SFML/Graphics/View.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window.hpp
+	<SFML/System.hpp>
+	<SFML/Window/Clipboard.hpp>
+	<SFML/Window/Context.hpp>
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/Window/Cursor.hpp>
+	<SFML/Window/Event.hpp>
+	<SFML/Window/Joystick.hpp>
+	<SFML/Window/Keyboard.hpp>
+	<SFML/Window/Mouse.hpp>
+	<SFML/Window/Sensor.hpp>
+	<SFML/Window/Touch.hpp>
+	<SFML/Window/VideoMode.hpp>
+	<SFML/Window/Window.hpp>
+	<SFML/Window/WindowHandle.hpp>
+	<SFML/Window/WindowStyle.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Clock.hpp>
+	<SFML/System/Err.hpp>
+	<SFML/System/FileInputStream.hpp>
+	<SFML/System/InputStream.hpp>
+	<SFML/System/Lock.hpp>
+	<SFML/System/MemoryInputStream.hpp>
+	<SFML/System/Mutex.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Sleep.hpp>
+	<SFML/System/String.hpp>
+	<SFML/System/Thread.hpp>
+	<SFML/System/ThreadLocal.hpp>
+	<SFML/System/ThreadLocalPtr.hpp>
+	<SFML/System/Time.hpp>
+	<SFML/System/Utf.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/Vector3.hpp>
+
+1539635488 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\config.hpp
+	"TargetConditionals.h"
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\clock.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Time.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\time.hpp
+	<SFML/System/Export.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\err.hpp
+	<SFML/System/Export.hpp>
+	<ostream>
+
+1539635488 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\fileinputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Export.hpp>
+	<SFML/System/InputStream.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<cstdio>
+	<string>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\inputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Export.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\noncopyable.hpp
+	<SFML/System/Export.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\lock.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\memoryinputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/InputStream.hpp>
+	<SFML/System/Export.hpp>
+	<cstdlib>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\mutex.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\sleep.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Time.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\string.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Utf.hpp>
+	<iterator>
+	<locale>
+	<string>
+	<SFML/System/String.inl>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\utf.hpp
+	<SFML/Config.hpp>
+	<algorithm>
+	<locale>
+	<string>
+	<cstdlib>
+	<SFML/System/Utf.inl>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\utf.inl
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\string.inl
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\thread.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<cstdlib>
+	<SFML/System/Thread.inl>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\thread.inl
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\threadlocal.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<cstdlib>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\threadlocalptr.hpp
+	<SFML/System/ThreadLocal.hpp>
+	<SFML/System/ThreadLocalPtr.inl>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\threadlocalptr.inl
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\vector2.hpp
+	<SFML/System/Vector2.inl>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\vector2.inl
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\vector3.hpp
+	<SFML/System/Vector3.inl>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\system\vector3.inl
+
+1539635488 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\clipboard.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/String.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\context.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\glresource.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\contextsettings.hpp
+	<SFML/Config.hpp>
+
+1539635488 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\cursor.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\event.hpp
+	<SFML/Config.hpp>
+	<SFML/Window/Joystick.hpp>
+	<SFML/Window/Keyboard.hpp>
+	<SFML/Window/Mouse.hpp>
+	<SFML/Window/Sensor.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\joystick.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/String.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\keyboard.hpp
+	<SFML/Window/Export.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\mouse.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\sensor.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector3.hpp>
+	<SFML/System/Time.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\touch.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\videomode.hpp
+	<SFML/Window/Export.hpp>
+	<vector>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\window.hpp
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/Window/Cursor.hpp>
+	<SFML/Window/Export.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/Window/VideoMode.hpp>
+	<SFML/Window/WindowHandle.hpp>
+	<SFML/Window/WindowStyle.hpp>
+	<SFML/System/Clock.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/String.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\windowhandle.hpp
+	<SFML/Config.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\window\windowstyle.hpp
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\blendmode.hpp
+	<SFML/Graphics/Export.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\circleshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\shape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\drawable.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\renderstates.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/Transform.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\transform.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\rect.hpp
+	<SFML/System/Vector2.hpp>
+	<algorithm>
+	<SFML/Graphics/Rect.inl>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\rect.inl
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\transformable.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Transform.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\vertexarray.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<vector>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\vertex.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\color.hpp
+	<SFML/Graphics/Export.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\primitivetype.hpp
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\convexshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+	<vector>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\font.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Glyph.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/String.hpp>
+	<map>
+	<string>
+	<vector>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\glyph.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\texture.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Image.hpp>
+	<SFML/Window/GlResource.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\image.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<string>
+	<vector>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\rectangleshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\rendertarget.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/View.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/System/NonCopyable.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\view.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/System/Vector2.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\rendertexture.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Window/ContextSettings.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\renderwindow.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Graphics/Image.hpp>
+	<SFML/Window/Window.hpp>
+	<string>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\shader.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Glsl.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/Vector3.hpp>
+	<map>
+	<string>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\glsl.hpp
+	<SFML/Graphics/Transform.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/Vector3.hpp>
+	<SFML/Graphics/Glsl.inl>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\glsl.inl
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\sprite.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/Graphics/Rect.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\text.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/Font.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/System/String.hpp>
+	<string>
+	<vector>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\graphics\vertexbuffer.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Window/GlResource.hpp>
+
+1753302588 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\include\menu.h
+	<SFML/Graphics.hpp>
+	"SoundManager.h"
+	<iostream>
+
+1753064782 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\include\soundmanager.h
+	<SFML/Audio.hpp>
+	<string>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio.hpp
+	<SFML/System.hpp>
+	<SFML/Audio/InputSoundFile.hpp>
+	<SFML/Audio/Listener.hpp>
+	<SFML/Audio/Music.hpp>
+	<SFML/Audio/OutputSoundFile.hpp>
+	<SFML/Audio/Sound.hpp>
+	<SFML/Audio/SoundBuffer.hpp>
+	<SFML/Audio/SoundBufferRecorder.hpp>
+	<SFML/Audio/SoundFileFactory.hpp>
+	<SFML/Audio/SoundFileReader.hpp>
+	<SFML/Audio/SoundFileWriter.hpp>
+	<SFML/Audio/SoundRecorder.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<SFML/Audio/SoundStream.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\inputsoundfile.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<SFML/System/Time.hpp>
+	<string>
+	<algorithm>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\export.hpp
+	<SFML/Config.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\listener.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/System/Vector3.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\music.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundStream.hpp>
+	<SFML/Audio/InputSoundFile.hpp>
+	<SFML/System/Mutex.hpp>
+	<SFML/System/Time.hpp>
+	<string>
+	<vector>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\soundstream.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<SFML/System/Thread.hpp>
+	<SFML/System/Time.hpp>
+	<SFML/System/Mutex.hpp>
+	<cstdlib>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\soundsource.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/AlResource.hpp>
+	<SFML/System/Vector3.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\alresource.hpp
+	<SFML/Audio/Export.hpp>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\outputsoundfile.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/System/NonCopyable.hpp>
+	<string>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\sound.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<SFML/System/Time.hpp>
+	<cstdlib>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\soundbuffer.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/AlResource.hpp>
+	<SFML/System/Time.hpp>
+	<string>
+	<vector>
+	<set>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\soundbufferrecorder.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundBuffer.hpp>
+	<SFML/Audio/SoundRecorder.hpp>
+	<vector>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\soundrecorder.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/AlResource.hpp>
+	<SFML/System/Thread.hpp>
+	<SFML/System/Time.hpp>
+	<vector>
+	<string>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\soundfilefactory.hpp
+	<SFML/Audio/Export.hpp>
+	<string>
+	<vector>
+	<SFML/Audio/SoundFileFactory.inl>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\soundfilefactory.inl
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\soundfilereader.hpp
+	<SFML/Audio/Export.hpp>
+	<string>
+
+1525812018 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\sfml\include\sfml\audio\soundfilewriter.hpp
+	<SFML/Audio/Export.hpp>
+	<string>
+
+1753294713 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\include\gameplay.h
+	<SFML/Graphics.hpp>
+	"ChunkManager.h"
+	"HUD.h"
+	"Personaje.h"
+	"PauseMenu.h"
+	"EntityManager.h"
+	"CollisionManager.h"
+	"SoundManager.h"
+	"Arma.h"
+	"iostream"
+	"rankingManager.h"
+	"Archivo.h"
+	"Menu.h"
+
+1750876074 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\include\chunkmanager.h
+	<SFML/Graphics.hpp>
+	<map>
+	<vector>
+	"TileMap.h"
+
+1753064642 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\include\tilemap.h
+	<SFML/Graphics.hpp>
+
+1750951646 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\include\hud.h
+	<SFML/Graphics.hpp>
+	"Personaje.h"
+
+1753118064 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\include\personaje.h
+	"Entity.h"
+	"Arma.h"
+	<SFML/Graphics.hpp>
+
+1750954386 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\include\entity.h
+	<SFML/Graphics.hpp>
+
+1751049870 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\include\arma.h
+	<SFML/Graphics.hpp>
+	"SoundManager.h"
+	"EntityManager.h"
+	"Proyectil.h"
+
+1750953608 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\include\entitymanager.h
+	<vector>
+	"Entity.h"
+	<SFML/Graphics.hpp>
+
+1751049870 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\include\proyectil.h
+	"Entity.h"
+
+1753061077 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\include\pausemenu.h
+	<SFML/Graphics.hpp>
+	"SoundManager.h"
+
+1750959940 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\include\collisionmanager.h
+	"EntityManager.h"
+	"Personaje.h"
+	"Enemigo.h"
+	"PocionDeVida.h"
+	"GemaDeExperiencia.h"
+	"Boss.h"
+	"SoundManager.h"
+
+1750959738 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\include\enemigo.h
+	"Entity.h"
+	"EntityManager.h"
+
+1750215802 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\include\pociondevida.h
+	"Entity.h"
+
+1750216078 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\include\gemadeexperiencia.h
+	"Entity.h"
+
+1750959854 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\include\boss.h
+	"Entity.h"
+	"EntityManager.h"
+	"Enemigo.h"
+
+1753130744 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\include\rankingmanager.h
+	"RegistroRanking.h"
+	"Archivo.h"
+	<SFML/Graphics.hpp>
+
+1753303167 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\include\registroranking.h
+	<string>
+	<cstring>
+	"Personaje.h"
+
+1753067912 d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\include\archivo.h
+	"RegistroRanking.h"
+	<string>
+	<cstdio>
+
+1753736480 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\src\archivo.cpp
+	"Archivo.h"
+	<iostream>
+	<cstring>
+
+1751049870 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\src\arma.cpp
+	"Arma.h"
+	<cmath>
+	<stdexcept>
+
+1750956624 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\src\boss.cpp
+	"Boss.h"
+	<cmath>
+
+1753736480 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\src\chunkmanager.cpp
+	<iostream>
+	"ChunkManager.h"
+	<cmath>
+	<cstdlib>
+
+1753129877 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\src\collisionmanager.cpp
+	"CollisionManager.h"
+	"SoundManager.h"
+	<iostream>
+	<cmath>
+
+1750959738 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\src\enemigo.cpp
+	"Enemigo.h"
+	<cmath>
+
+1750975280 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\src\entity.cpp
+	"Entity.h"
+
+1751049870 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\src\entitymanager.cpp
+	"EntityManager.h"
+	"Enemigo.h"
+	"Boss.h"
+	"PocionDeVida.h"
+	"GemaDeExperiencia.h"
+	"Proyectil.h"
+	<cmath>
+
+1753728183 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\src\gameplay.cpp
+	"Gameplay.h"
+	<cmath>
+	<iostream>
+	"Personaje.h"
+	"SoundManager.h"
+	"rankingManager.h"
+	"Archivo.h"
+	"RegistroRanking.h"
+
+1750902030 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\src\gemadeexperiencia.cpp
+	"GemaDeExperiencia.h"
+	<cmath>
+
+1750953610 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\src\hud.cpp
+	"HUD.h"
+	<sstream>
+
+1753728183 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\src\menu.cpp
+	"Menu.h"
+	"SoundManager.h"
+	"RegistroRanking.h"
+	"Archivo.h"
+	<SFML/System.hpp>
+	<SFML/Graphics.hpp>
+
+1753118197 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\src\pausemenu.cpp
+	"PauseMenu.h"
+	"RegistroRanking.h"
+	"Archivo.h"
+	"iostream"
+
+1753118133 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\src\personaje.cpp
+	"Personaje.h"
+	<SFML/Window/Keyboard.hpp>
+	<iostream>
+
+1750887606 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\src\pociondevida.cpp
+	"PocionDeVida.h"
+	<cmath>
+
+1751049870 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\src\proyectil.cpp
+	"Proyectil.h"
+	<cmath>
+
+1753729155 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\src\rankingmanager.cpp
+	"rankingManager.h"
+	<iostream>
+	<algorithm>
+	<vector>
+	<cstring>
+	<cctype>
+
+1753730692 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\src\registroranking.cpp
+	"RegistroRanking.h"
+	"Personaje.h"
+	<cstring>
+	<iostream>
+	<string>
+
+1753064748 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\src\soundmanager.cpp
+	"SoundManager.h"
+	"Personaje.h"
+	<stdexcept>
+	<iostream>
+
+1753728183 source:d:\recursos-utn-para-estudiar\primer-cuatri 2025\programacion2\proyectos\no te mueras elult\pruebajuegosuv_ult\src\tilemap.cpp
+	"TileMap.h"
+	<iostream>
 

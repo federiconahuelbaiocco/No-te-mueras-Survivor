@@ -3,9 +3,12 @@
 #include <iostream>
 #include "Personaje.h"
 #include "SoundManager.h"
-#include "SaveSystem.h"
-#include "SaveData.h"
-#include "RankingManager.h"
+#include "rankingManager.h"
+#include "Archivo.h"
+#include "RegistroRanking.h"
+
+
+//class Archivo;
 
 Gameplay::Gameplay(sf::RenderWindow& win, SoundManager& soundManager, const std::string& nombreJugador)
     : window(win),
@@ -98,7 +101,7 @@ Gameplay::Gameplay(sf::RenderWindow& win, SoundManager& soundManager, const std:
     salirText.setPosition(window.getSize().x / 2.f, window.getSize().y / 2.f + 40.f);
 
     bossText.setFont(hudFont);
-    bossText.setString("¡UN BOSS HA APARECIDO!");
+    bossText.setString("Â¡UN BOSS HA APARECIDO!");
     bossText.setCharacterSize(24);
     bossText.setFillColor(sf::Color::White);
     bossText.setOutlineColor(sf::Color::Black);
@@ -106,8 +109,10 @@ Gameplay::Gameplay(sf::RenderWindow& win, SoundManager& soundManager, const std:
     sf::FloatRect boundsBoss = bossText.getLocalBounds();
     bossText.setOrigin(boundsBoss.width / 2.f, boundsBoss.height / 2.f);
     bossText.setPosition(window.getSize().x / 2.f, window.getSize().y / 2.f - 150.f);
+}
 
-    rankingManager.load("rankings.txt");
+Personaje* Gameplay::getPersonaje() const {
+        return personaje;
 }
 
 Gameplay::~Gameplay()
@@ -120,8 +125,10 @@ Gameplay::~Gameplay()
 int Gameplay::run()
 {
     sf::Clock clock;
-    tiempoPartida.restart(); // Reinicia la duración real de esta partida
+    tiempoPartida.restart(); // Reinicia la duraciÃ³n de la partida
     pauseMenu.resetReturnToMainMenu();
+    registroGuardado = false;
+    animacionMuerteTerminada = false;
 
     soundManager.setMenuMusicEnabled(false);
     soundManager.setGameplayMusicEnabled(true);
@@ -129,28 +136,27 @@ int Gameplay::run()
 
     while (window.isOpen())
     {
+        float deltaTime = clock.restart().asSeconds();
+        handleEvents();
+
         if (pauseMenu.shouldReturnToMainMenu())
         {
             soundManager.setGameplayMusicEnabled(false);
             soundManager.setMenuMusicEnabled(true);
-            return 2; // Volver al menú
+            return 2; // Volver al menÃº por pausa
         }
-
-        float deltaTime = clock.restart().asSeconds();
-        handleEvents();
 
         if (!pauseMenu.isPaused())
         {
             update(deltaTime);
         }
 
-        SaveData dataActual = personaje->generarSaveData(nombreJugador);
-        pauseMenu.setSaveData(dataActual);
-
         render();
+
+
     }
 
-    return -1;
+    return -1; // Cierre de ventana u otra condiciÃ³n externa
 }
 
 void Gameplay::handleEvents()
@@ -159,32 +165,43 @@ void Gameplay::handleEvents()
     while (window.pollEvent(event))
     {
         if (event.type == sf::Event::Closed)
-            window.close();
-
-        if (event.type == sf::Event::KeyPressed && event.key.code == sf::Keyboard::F6)
         {
-            int slot = 1;
-            cargarPartida(slot);
+            if (!registroGuardado && personaje && !nombreJugador.empty()) {
+                RegistroRanking reg;
+                reg.setDatos(nombreJugador, personaje, getDuracionPartida());
+                archivo.agregarRegistro(reg);
+                registroGuardado = true;
+            }
+
+
+            window.close();
         }
 
         if (event.type == sf::Event::KeyPressed && event.key.code == sf::Keyboard::Escape)
         {
             if (personaje->estaMuerto() && animacionMuerteTerminada)
                 pauseMenu.setReturnToMainMenu();
+
+            if (!registroGuardado && personaje && !nombreJugador.empty()) {
+                RegistroRanking reg;
+                reg.setDatos(nombreJugador, personaje, getDuracionPartida());
+                archivo.agregarRegistro(reg);
+                registroGuardado = true;
+            }
+
         }
 
         pauseMenu.processEvent(event);
     }
 }
 
+
 void Gameplay::update(float deltaTime)
 {
-
     if (personaje->getVida() == 0 && !seReprodujoSonidoMuerte)
     {
         soundManager.playPjKillSoundEffect(*personaje);
         seReprodujoSonidoMuerte = true;
-
     }
 
     if (!personaje->estaMuerto())
@@ -199,12 +216,10 @@ void Gameplay::update(float deltaTime)
         {
             sf::Vector2f offset(rand() % 120 - 60.f, rand() % 120 - 60.f);
             sf::Vector2f spawnPos = personaje->getPosition() + offset;
-
             entityManager.spawnPotion(pocionTexture, spawnPos);
-
-
             relojPocion.restart();
         }
+
         if (!bossSpawneado && relojBoss.getElapsedTime().asSeconds() >= tiempoAparicionBoss)
         {
             sf::Vector2f posBoss = personaje->getPosition() + sf::Vector2f(300.f, -100.f);
@@ -214,15 +229,16 @@ void Gameplay::update(float deltaTime)
             relojBossTexto.restart();
         }
 
-
         if (relojEnemyWave.getElapsedTime().asSeconds() >= tiempoEntreWaves)
         {
             sf::Vector2f posWave = personaje->getPosition();
             entityManager.spawnEnemyWave(enemigosPorWave, posWave, 2000.f, 350.f);
-            if(personaje->getNivel()>1)
+
+            if (personaje->getNivel() > 1)
             {
                 enemigosPorWave += 10;
             }
+
             relojEnemyWave.restart();
         }
 
@@ -249,12 +265,23 @@ void Gameplay::update(float deltaTime)
     else if (!animacionMuerteTerminada)
     {
         personaje->update(deltaTime, view);
+
         if (personaje->getCurrentFrame() >= personaje->getFrameInicioMuerte() + 4)
         {
             animacionMuerteTerminada = true;
+
+            if (!registroGuardado && personaje && !nombreJugador.empty())
+            {
+                RegistroRanking reg;
+                reg.setDatos(nombreJugador, personaje, getDuracionPartida());
+                archivo.agregarRegistro(reg);
+                registroGuardado = true;
+            }
+
         }
     }
 }
+
 
 void Gameplay::render()
 {
@@ -262,7 +289,6 @@ void Gameplay::render()
     window.setView(view);
 
     window.draw(chunkManager);
-    window.draw(backgroundMap);
     personaje->getArma().render(window);
     window.draw(*personaje);
     entityManager.render(window);
@@ -301,27 +327,6 @@ void Gameplay::render()
     }
 
     window.display();
-}
-
-
-bool Gameplay::cargarPartida(int slot)
-{
-    SaveData data;
-    if (!SaveSystem::cargarPartida(data, slot))
-    {
-        std::cerr << "Slot " << slot << " vacío o inaccesible\n";
-        return false;
-    }
-
-    personaje->cargarDesdeSaveData(data);
-    nombreJugador = data.getNombre();
-
-    view.setCenter(personaje->getPosition());
-    chunkManager.updateChunksAround(personaje->getPosition());
-
-    std::cout << "Partida cargada desde slot " << slot
-              << " (Jugador: " << data.getNombre() << ", Nivel: " << data.getNivel() << ")\n";
-    return true;
 }
 
 

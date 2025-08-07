@@ -9,9 +9,11 @@
 #include "SoundManager.h"
 #include "Arma.h"
 #include "iostream"
-#include "SaveSystem.h"
-#include "SaveData.h"
-#include "RankingManager.h"
+#include "rankingManager.h"
+#include "Archivo.h"
+#include "Menu.h"
+
+//class Archivo;
 
 
 class Gameplay {
@@ -20,19 +22,21 @@ public:
     ~Gameplay();
 
     int run();
-    bool cargarPartida(int slot);Personaje* getPersonaje() const {return personaje;}
     float getDuracionPartida() const {return tiempoPartida.getElapsedTime().asSeconds();}
+    void setMenu(Menu* m) { menu = m; }
+    Personaje* getPersonaje() const;
 
 private:
     sf::RenderWindow& window;
     sf::View view;
-    sf::Sprite backgroundMap;
+    //sf::Sprite backgroundMap;
 
     SoundManager& soundManager;
     ChunkManager chunkManager;
     HUD* hud = nullptr;
     Personaje* personaje = nullptr;
     PauseMenu pauseMenu;
+    Menu* menu = nullptr;
     EntityManager entityManager;
     CollisionManager* collisionManager = nullptr;
 
@@ -58,6 +62,7 @@ private:
 
     bool animacionMuerteTerminada = false;
     bool volverAlMenu = false;
+    bool registroGuardado = false;
 
     sf::Clock tiempoPartida;
     sf::Clock relojPocion;
@@ -74,9 +79,7 @@ private:
     bool mostrarBossTexto = false;
     bool seReprodujoSonidoMuerte = false;
     std::string nombreJugador;
-
-    RankingManager rankingManager{5};
-
+    Archivo archivo;
 
 
     void handleEvents();

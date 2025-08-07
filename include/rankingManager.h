@@ -1,36 +1,34 @@
 #pragma once
-#include <string>
-#include <vector>
+#include "RegistroRanking.h"
+#include "Archivo.h"
 #include <SFML/Graphics.hpp>
+class Archivo;
 
 class RankingManager {
+private:
+    RegistroRanking* _vecReg;
+    int _cantidadRegistros;
+
 public:
-    struct Entry {
-        std::string name;
-        int score;
-        int nivel;
-        float duracion;
+    RankingManager();
+    ~RankingManager();
+
+    bool cargarRegistrosVector(Archivo& gestorArchivo);
+
+    void ordenarPorScoreDescendente();
+    void ordenarPorNivelDescendente();
+    void ordenarPorDuracionDescendente();
+
+    RegistroRanking getRegistro(int index) const;
+    int getCantidadRegistros() const;
+
+    enum ModoOrdenamiento {
+    POR_SCORE,
+    POR_NIVEL,
+    POR_DURACION
     };
 
-    explicit RankingManager(int topN = 10);
-
-    // Cargar y guardar desde archivo
-    bool load(const std::string& filename = "rankings.txt");
-    bool save(const std::string& filename = "rankings.txt") const;
-
-    // Agregar entrada al ranking
-    void addEntry(const std::string& name, int score, int nivel, float duracion);
-
-    // Obtener todas las entradas
-    const std::vector<Entry>& getEntries() const;
-
-    // Mostrar ranking visual con botones
-    void mostrarRanking(sf::RenderWindow& window) const;
-
-private:
-    int maxEntries = 10;
-    std::vector<Entry> entries;
-
-    // sf::Texture botonesTexture;
-    // sf::Sprite btnScore, btnNivel, btnDuracion;
+    void mostrarRankingInteractivo(sf::RenderWindow& window);
 };
+
+

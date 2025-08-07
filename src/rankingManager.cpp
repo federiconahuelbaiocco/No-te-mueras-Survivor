@@ -1,187 +1,219 @@
-#include "RankingManager.h"
-#include <fstream>
+#include "rankingManager.h"
+#include <iostream>
 #include <algorithm>
-#include <sstream>
-#include <iomanip>
+#include <vector>
+#include <cstring>
+#include <cctype>
 
-RankingManager::RankingManager(int topN)
-    : maxEntries(topN)
-{}
+RankingManager::RankingManager() : _vecReg(nullptr), _cantidadRegistros(0) {}
 
-bool RankingManager::load(const std::string& filename) {
-    entries.clear();
-    std::ifstream in(filename);
-    if (!in.is_open()) return false;
+RankingManager::~RankingManager() {
+    delete[] _vecReg;
+    _vecReg = nullptr;
+    _cantidadRegistros = 0;
+}
 
-    std::string line;
-    while (std::getline(in, line)) {
-        if (line.empty()) continue;
-
-        std::istringstream ss(line);
-        std::string name;
-        int score, nivel;
-        float duracion;
-
-        ss >> name >> score >> nivel >> duracion;
-        if (ss.fail() || score < 0 || nivel < 0 || duracion < 0.f) continue;
-
-        entries.push_back({name, score, nivel, duracion});
+bool RankingManager::cargarRegistrosVector(Archivo& gestorArchivo) {
+    int cantReg = gestorArchivo.getCantidadRegistros();
+    if (cantReg == 0) {
+        std::cout << "[ERROR] No se pudieron leer registros del Ranking." << std::endl;
+        return false;
     }
 
-    std::sort(entries.begin(), entries.end(),
-              [](const Entry& a, const Entry& b){ return a.score > b.score; });
+    std::vector<RegistroRanking> registrosValidos;
 
-    if ((int)entries.size() > maxEntries)
-        entries.resize(maxEntries);
+    for (int i = 0; i < cantReg; ++i) {
+        RegistroRanking reg = gestorArchivo.Leer(i);
 
-    return true;
-}
-
-bool RankingManager::save(const std::string& filename) const {
-    std::ofstream out(filename, std::ios::trunc);
-    if (!out.is_open()) return false;
-
-    for (const auto& e : entries) {
-        out << e.name << " " << e.score << " " << e.nivel << " " << e.duracion << "\n";
-    }
-
-    return true;
-}
-
-void RankingManager::addEntry(const std::string& name, int score, int nivel, float duracion) {
-    entries.push_back({name, score, nivel, duracion});
-
-    std::sort(entries.begin(), entries.end(),
-              [](const Entry& a, const Entry& b){ return a.score > b.score; });
-
-    if ((int)entries.size() > maxEntries)
-        entries.resize(maxEntries);
-}
-
-const std::vector<RankingManager::Entry>& RankingManager::getEntries() const {
-    return entries;
-}
-
-void RankingManager::mostrarRanking(sf::RenderWindow& window) const {
-    sf::Font font;
-    font.loadFromFile("Assets/Fonts/Retro.ttf");
-
-    // Cargar textura de botones personalizados
-    sf::Texture botonTexture;
-    botonTexture.loadFromFile("Assets/Menus/MenuIcons/iconsRamking.png");
-
-    const int ancho = 249;
-    const int alto = 99;
-
-    // Etiqueta "Ordenar por:"
-    sf::Text ordenLabel("Ordenar por:", font, 20);
-    ordenLabel.setFillColor(sf::Color::White);
-    ordenLabel.setPosition(50.f, 30.f);
-
-    // Sprites de botones con recortes desde la textura
-    sf::Sprite btnScore(botonTexture);
-    btnScore.setTextureRect(sf::IntRect(ancho,  alto * 3, ancho, alto-15));
-    btnScore.setPosition(200.f, 70.f);
-
-    sf::Sprite btnNivel(botonTexture);
-    btnNivel.setTextureRect(sf::IntRect(ancho, (alto+34) * 1, ancho, alto-23));
-    btnNivel.setPosition(420.f, 70.f);
-
-    sf::Sprite btnDuracion(botonTexture);
-    btnDuracion.setTextureRect(sf::IntRect(0, alto * 3, ancho, alto-15));
-    btnDuracion.setPosition(640.f, 70.f);
-
-    // Textos sobre cada botón
-    sf::Text textScore("Score", font, 16);
-    textScore.setFillColor(sf::Color::White);
-    textScore.setPosition(btnScore.getPosition().x + 75.f, btnScore.getPosition().y + 35.f);
-
-    sf::Text textNivel("Nivel", font, 16);
-    textNivel.setFillColor(sf::Color::White);
-    textNivel.setPosition(btnNivel.getPosition().x + 75.f, btnNivel.getPosition().y + 35.f);
-
-    sf::Text textDuracion("Duración", font, 16);
-    textDuracion.setFillColor(sf::Color::White);
-    textDuracion.setPosition(btnDuracion.getPosition().x + 65.f, btnDuracion.getPosition().y + 35.f);
-
-    // Instrucción abajo
-    sf::Text info("Presione ESC para volver", font, 18);
-    info.setFillColor(sf::Color::White);
-    info.setPosition((window.getSize().x - info.getLocalBounds().width) / 2.f,
-                     window.getSize().y - 35.f);
-
-    // Lista ordenable
-    std::vector<Entry> copia = entries;
-    enum Orden { POR_SCORE, POR_NIVEL, POR_DURACION };
-    Orden ordenActual = POR_SCORE;
-
-    auto aplicarOrden = [&](Orden criterio) {
-        ordenActual = criterio;
-        switch (criterio) {
-            case POR_SCORE:
-                std::sort(copia.begin(), copia.end(),
-                          [](const Entry& a, const Entry& b) { return a.score > b.score; });
+        // Validación: al menos un carácter imprimible en nombre[]
+        bool nombreValido = false;
+        for (int j = 0; j < sizeof(reg.getNombre()); ++j) {
+            if (std::isprint(reg.getNombre()[j]) && reg.getNombre()[j] != '\0') {
+                nombreValido = true;
                 break;
-            case POR_NIVEL:
-                std::sort(copia.begin(), copia.end(),
-                          [](const Entry& a, const Entry& b) { return a.nivel > b.nivel; });
-                break;
-            case POR_DURACION:
-                std::sort(copia.begin(), copia.end(),
-                          [](const Entry& a, const Entry& b) { return a.duracion < b.duracion; });
-                break;
-        }
-    };
-
-    aplicarOrden(POR_SCORE);
-
-    while (window.isOpen()) {
-        sf::Event ev;
-        while (window.pollEvent(ev)) {
-            if (ev.type == sf::Event::Closed)
-                window.close();
-            else if (ev.type == sf::Event::KeyPressed && ev.key.code == sf::Keyboard::Escape)
-                return;
-            else if (ev.type == sf::Event::MouseButtonPressed && ev.mouseButton.button == sf::Mouse::Left) {
-                sf::Vector2f mouse(ev.mouseButton.x, ev.mouseButton.y);
-                if (btnScore.getGlobalBounds().contains(mouse)) aplicarOrden(POR_SCORE);
-                if (btnNivel.getGlobalBounds().contains(mouse)) aplicarOrden(POR_NIVEL);
-                if (btnDuracion.getGlobalBounds().contains(mouse)) aplicarOrden(POR_DURACION);
             }
         }
 
-        window.clear(sf::Color::Black);
-        window.draw(ordenLabel);
-        window.draw(btnScore);
-        window.draw(btnNivel);
-        window.draw(btnDuracion);
-        window.draw(textScore);
-        window.draw(textNivel);
-        window.draw(textDuracion);
-
-        // Ranking visual
-        for (size_t i = 0; i < copia.size(); ++i) {
-            const auto& e = copia[i];
-            int minutos = static_cast<int>(e.duracion) / 60;
-            int segundos = static_cast<int>(e.duracion) % 60;
-
-            std::ostringstream ss;
-            ss << std::setw(2) << std::setfill('0') << minutos
-               << "m " << std::setw(2) << std::setfill('0') << segundos << "s";
-
-            sf::Text texto;
-            texto.setFont(font);
-            texto.setCharacterSize(22);
-            texto.setFillColor(sf::Color::Yellow);
-            texto.setString(std::to_string(i + 1) + ". " + e.name +
-                            " | Nivel " + std::to_string(e.nivel) +
-                            " | " + std::to_string(e.score) + " pts" +
-                            " | " + ss.str());
-            texto.setPosition(50.f, 190.f + i * 32.f); // espaciado bajado aún más
-            window.draw(texto);
+        if (!nombreValido) {
+            std::cout << "[WARN] Registro #" << i << " tiene nombre inválido. Ignorado.\n";
+            continue;
         }
 
-        window.draw(info);
+        registrosValidos.push_back(reg);
+    }
+
+    _cantidadRegistros = registrosValidos.size();
+    if (_cantidadRegistros == 0) {
+        std::cout << "[ERROR] No hay registros válidos para mostrar.\n";
+        return false;
+    }
+
+    _vecReg = new RegistroRanking[_cantidadRegistros];
+    if (!_vecReg) {
+        std::cout << "[ERROR] Fallo al reservar memoria para registros válidos.\n";
+        return false;
+    }
+
+    std::copy(registrosValidos.begin(), registrosValidos.end(), _vecReg);
+    return true;
+}
+
+void RankingManager::ordenarPorScoreDescendente() {
+    for (int i = 0; i < _cantidadRegistros - 1; ++i) {
+        for (int j = 0; j < _cantidadRegistros - i - 1; ++j) {
+            if (_vecReg[j].getScore() < _vecReg[j + 1].getScore()) {
+                std::swap(_vecReg[j], _vecReg[j + 1]);
+            }
+        }
+    }
+}
+
+void RankingManager::ordenarPorNivelDescendente() {
+    for (int i = 0; i < _cantidadRegistros - 1; ++i) {
+        for (int j = 0; j < _cantidadRegistros - i - 1; ++j) {
+            if (_vecReg[j].getNivel() < _vecReg[j + 1].getNivel()) {
+                std::swap(_vecReg[j], _vecReg[j + 1]);
+            }
+        }
+    }
+}
+
+void RankingManager::ordenarPorDuracionDescendente() {
+    for (int i = 0; i < _cantidadRegistros - 1; ++i) {
+        for (int j = 0; j < _cantidadRegistros - i - 1; ++j) {
+            if (_vecReg[j].getDuracion() < _vecReg[j + 1].getDuracion()) {
+                std::swap(_vecReg[j], _vecReg[j + 1]);
+            }
+        }
+    }
+}
+
+RegistroRanking RankingManager::getRegistro(int index) const {
+    if (index < 0 || index >= _cantidadRegistros) {
+        return RegistroRanking();
+    }
+    return _vecReg[index];
+}
+
+int RankingManager::getCantidadRegistros() const {
+    return _cantidadRegistros;
+}
+
+
+void RankingManager::mostrarRankingInteractivo(sf::RenderWindow& window) {
+    Archivo archivo;
+    RankingManager rm;
+
+    if (!rm.cargarRegistrosVector(archivo)) return;
+
+    ModoOrdenamiento ordenActual = POR_SCORE;
+    rm.ordenarPorScoreDescendente();
+
+    sf::Font fuente;
+    if (!fuente.loadFromFile("Assets/Fonts/Retro.ttf")) return;
+
+    sf::Text titulo("RANKING DE JUGADORES", fuente, 36);
+    titulo.setFillColor(sf::Color::Yellow);
+    titulo.setOutlineColor(sf::Color::Black);
+    titulo.setOutlineThickness(2.f);
+    titulo.setOrigin(titulo.getLocalBounds().width / 2.f, titulo.getLocalBounds().height / 2.f);
+    titulo.setPosition(window.getSize().x / 2.f, 80.f);
+
+    sf::Text salir("Presioná ESC para volver", fuente, 20);
+    salir.setFillColor(sf::Color::White);
+    salir.setPosition(20.f, window.getSize().y - 40.f);
+
+    sf::RectangleShape botonScore({140, 40});
+    sf::RectangleShape botonNivel({140, 40});
+    sf::RectangleShape botonTiempo({140, 40});
+
+    botonScore.setPosition(100.f, 20.f);
+    botonNivel.setPosition(260.f, 20.f);
+    botonTiempo.setPosition(420.f, 20.f);
+
+    sf::Text textoScore("Score", fuente, 20);
+    sf::Text textoNivel("Nivel", fuente, 20);
+    sf::Text textoTiempo("Duracion", fuente, 14);
+
+    textoScore.setPosition(botonScore.getPosition().x + 30.f, botonScore.getPosition().y + 8.f);
+    textoNivel.setPosition(botonNivel.getPosition().x + 30.f, botonNivel.getPosition().y + 8.f);
+    textoTiempo.setPosition(botonTiempo.getPosition().x + 20.f, botonTiempo.getPosition().y + 8.f);
+
+    auto generarFilas = [&](std::vector<sf::Text>& filas) {
+        filas.clear();
+        const int maxMostrar = std::min(10, rm.getCantidadRegistros());
+        float inicioY = window.getSize().y / 2.f - (maxMostrar * 16.f);
+
+        for (int i = 0; i < maxMostrar; ++i) {
+            RegistroRanking reg = rm.getRegistro(i);
+
+            char nombreSeguro[9];
+            std::memcpy(nombreSeguro, reg.getNombre(), 8);
+            nombreSeguro[8] = '\0';
+
+            std::string nombre = (nombreSeguro[0] != '\0') ? std::string(nombreSeguro) : "SinNombre";
+            if (nombre.length() > 12)
+                nombre = nombre.substr(0, 12) + "...";
+
+            std::string texto = std::to_string(i + 1) + ". " + nombre +
+                "  | Score: " + std::to_string(reg.getScore()) +
+                "  | Nivel: " + std::to_string(reg.getNivel()) +
+                "  | Tiempo: " + std::to_string(static_cast<int>(reg.getDuracion())) + "s";
+
+            sf::Text fila(texto, fuente, 18);
+            fila.setFillColor(sf::Color::White);
+            fila.setOutlineColor(sf::Color::Black);
+            fila.setOutlineThickness(1.5f);
+            fila.setOrigin(fila.getLocalBounds().width / 2.f, fila.getLocalBounds().height / 2.f);
+            fila.setPosition(window.getSize().x / 2.f, inicioY + i * 32.f);
+            filas.push_back(fila);
+        }
+    };
+
+    std::vector<sf::Text> filas;
+    generarFilas(filas);
+
+    bool mostrando = true;
+    while (mostrando && window.isOpen()) {
+        sf::Event event;
+        while (window.pollEvent(event)) {
+            if (event.type == sf::Event::Closed)
+                window.close();
+
+            if (event.type == sf::Event::KeyPressed && event.key.code == sf::Keyboard::Escape)
+                mostrando = false;
+
+            if (event.type == sf::Event::MouseButtonPressed && event.mouseButton.button == sf::Mouse::Left) {
+                sf::Vector2f mouse = window.mapPixelToCoords(sf::Mouse::getPosition(window));
+
+                if (botonScore.getGlobalBounds().contains(mouse)) {
+                    ordenActual = POR_SCORE;
+                    rm.ordenarPorScoreDescendente();
+                    generarFilas(filas);
+                } else if (botonNivel.getGlobalBounds().contains(mouse)) {
+                    ordenActual = POR_NIVEL;
+                    rm.ordenarPorNivelDescendente();
+                    generarFilas(filas);
+                } else if (botonTiempo.getGlobalBounds().contains(mouse)) {
+                    ordenActual = POR_DURACION;
+                    rm.ordenarPorDuracionDescendente();
+                    generarFilas(filas);
+                }
+            }
+        }
+
+        botonScore.setFillColor(ordenActual == POR_SCORE ? sf::Color::Green : sf::Color(150, 150, 250));
+        botonNivel.setFillColor(ordenActual == POR_NIVEL ? sf::Color::Green : sf::Color(150, 150, 250));
+        botonTiempo.setFillColor(ordenActual == POR_DURACION ? sf::Color::Green : sf::Color(150, 150, 250));
+
+        window.clear(sf::Color::Black);
+        window.draw(titulo);
+        window.draw(botonScore); window.draw(textoScore);
+        window.draw(botonNivel); window.draw(textoNivel);
+        window.draw(botonTiempo); window.draw(textoTiempo);
+        for (auto& fila : filas)
+            window.draw(fila);
+        window.draw(salir);
         window.display();
     }
 }

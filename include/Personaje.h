@@ -1,7 +1,6 @@
 #pragma once
 #include "Entity.h"
 #include "Arma.h"
-#include "SaveData.h"
 #include <SFML/Graphics.hpp>
 
 class Personaje : public Entity {
@@ -10,13 +9,6 @@ public:
     void update(float deltaTime, sf::View& view) override;
     sf::Vector2f getPosition() const;
     bool estaMoviendo = false;
-
-    // Empaqueta el estado actual en un SaveData
-    SaveData generarSaveData(const std::string& nombreJugador) const;
-
-    // Restaura estado desde un SaveData
-    void cargarDesdeSaveData(const SaveData& data);
-
 
     sf::Clock flashClock;
     bool estaRecibiendoDanio = false;

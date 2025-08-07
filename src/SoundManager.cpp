@@ -5,63 +5,55 @@
 
 
 SoundManager::SoundManager() {
-    // M�sica del men�
-    if (!menuMusic.openFromFile("Assets/Sound-Music/Music/mix2.ogg")) {
-        throw std::runtime_error("No se pudo cargar la m�sica del men�.");
-    }
+    // Música del menú
+    if (!menuMusic.openFromFile("Assets/Sound-Music/Music/mix2.ogg"))
+        throw std::runtime_error("No se pudo cargar la música del menú.");
     menuMusic.setLoop(true);
 
-    // Sonido de selecci�n (Enter)
-    if (!buttonClickBuffer.loadFromFile("Assets/Sound-Music/Sounds/select.wav")) {
+    // Sonido de selección (Enter)
+    if (!buttonClickBuffer.loadFromFile("Assets/Sound-Music/Sounds/select.wav"))
         throw std::runtime_error("No se pudo cargar select.wav.");
-    }
     buttonClick.setBuffer(buttonClickBuffer);
-    selectSound = buttonClick;  //  opcional si quer�s compartirlo
+    selectSound = buttonClick;
 
-    // Sonido de navegaci�n (W/S)
-    if (!navigateBuffer.loadFromFile("Assets/Sound-Music/Sounds/selectMove.wav")) {
+    // Sonido de navegación (W/S)
+    if (!navigateBuffer.loadFromFile("Assets/Sound-Music/Sounds/selectMove.wav"))
         throw std::runtime_error("No se pudo cargar selectMove.wav.");
-    }
     navigateSound.setBuffer(navigateBuffer);
-    if (!gameplayMusic.openFromFile("Assets/Sound-Music/Music/musica2.ogg")) {
-    throw std::runtime_error("No se pudo cargar la m�sica del juego.");
-    }
+
+    // Música de gameplay
+    if (!gameplayMusic.openFromFile("Assets/Sound-Music/Music/musica2.ogg"))
+        throw std::runtime_error("No se pudo cargar la música del juego.");
     gameplayMusic.setLoop(true);
 
-    //Sonido muerte del personaje
-    if (!muerteBuffer.loadFromFile("Assets/Sound-Music/Sounds/muerto.wav")) {
-    throw std::runtime_error("No se pudo cargar el sonido de muerte.");
-    }
+    // Sonido de muerte
+    if (!muerteBuffer.loadFromFile("Assets/Sound-Music/Sounds/muerto.wav"))
+        throw std::runtime_error("No se pudo cargar el sonido de muerte.");
     muerteSound.setBuffer(muerteBuffer);
 
-    //Sonido Gema Experiencia
-    if (!gemaBuffer.loadFromFile("Assets/Sound-Music/Sounds/JuntaGema.wav")) {
-    throw std::runtime_error("No se pudo cargar el sonido de Gema.");
-    }
+    // Sonido de gema
+    if (!gemaBuffer.loadFromFile("Assets/Sound-Music/Sounds/JuntaGema.wav"))
+        throw std::runtime_error("No se pudo cargar el sonido de Gema.");
     gemaSound.setBuffer(gemaBuffer);
 
-    //Sonido Posion de vida
-    if (!pocionBuffer.loadFromFile("Assets/Sound-Music/Sounds/JuntaPosionVida.wav")) {
-    throw std::runtime_error("No se pudo cargar el sonido de Posion de vida.");
-    }
+    // Sonido de poción de vida
+    if (!pocionBuffer.loadFromFile("Assets/Sound-Music/Sounds/JuntaPosionVida.wav"))
+        throw std::runtime_error("No se pudo cargar el sonido de Poción de vida.");
     pocionSound.setBuffer(pocionBuffer);
 
-     //Sonido Contacto Danio Boss
-    if (!contactoBossBuffer.loadFromFile("Assets/Sound-Music/Sounds/ContactoDanioBoss.wav")) {
-    throw std::runtime_error("No se pudo cargar el sonido de Danio Boss.");
-    }
+    // Sonido de daño del boss
+    if (!contactoBossBuffer.loadFromFile("Assets/Sound-Music/Sounds/ContactoDanioBoss.wav"))
+        throw std::runtime_error("No se pudo cargar el sonido de Daño Boss.");
     contactoBossSound.setBuffer(contactoBossBuffer);
 
-     //Sonido Contacto Danio
-    if (!contactoBuffer.loadFromFile("Assets/Sound-Music/Sounds/ContactoDanio1.wav")) {
-    throw std::runtime_error("No se pudo cargar el sonido de Danio.");
-    }
+    // Sonido de contacto común
+    if (!contactoBuffer.loadFromFile("Assets/Sound-Music/Sounds/ContactoDanio1.wav"))
+        throw std::runtime_error("No se pudo cargar el sonido de Daño.");
     contactoSound.setBuffer(contactoBuffer);
 
-    //Sonido Disparo
-    if (!disparoBuffer.loadFromFile("Assets/Sound-Music/Sounds/Disparo.wav")) {
-    throw std::runtime_error("No se pudo cargar el sonido de Gema.");
-    }
+    // Sonido de disparo
+    if (!disparoBuffer.loadFromFile("Assets/Sound-Music/Sounds/Disparo.wav"))
+        throw std::runtime_error("No se pudo cargar el sonido de Disparo.");
     disparoSound.setBuffer(disparoBuffer);
 }
 
@@ -76,17 +68,16 @@ void SoundManager::stopMenuMusic() {
 }
 
 void SoundManager::playSoundEffect(const std::string& soundName) {
-    if (!soundEffectsEnabled) return;  // Evita reproducir sonidos si est�n desactivados
+    if (!soundEffectsEnabled) return;
 
-    if (soundName == "navigate") {
+    if (soundName == "navigate")
         navigateSound.play();
-    } else if (soundName == "select") {
+    else if (soundName == "select")
         selectSound.play();
-    }
 }
 
 void SoundManager::setSoundEffectsEnabled(bool enabled) {
-    soundEffectsEnabled = enabled;  // Cambia el estado de los efectos de sonido
+    soundEffectsEnabled = enabled;
 }
 
 void SoundManager::setMenuMusicEnabled(bool enabled) {
@@ -119,23 +110,6 @@ void SoundManager::setGameplayMusicEnabled(bool enabled) {
     }
 }
 
- //Para el sonido de kill
-/*void SoundManager::playPjKillSoundEffect(const Personaje& personaje) {
-    if (personaje.getVida() == 0 && soundEffectsEnabled) {
-        sf::SoundBuffer buffer;
-        if (!buffer.loadFromFile("Assets/Sound-Music/Sounds/muerto.wav")) {
-            throw std::runtime_error("No se pudo cargar el sonido de muerte del personaje.");
-        }
-
-        sf::Sound muerteSound;
-        muerteSound.setBuffer(buffer);
-        muerteSound.play();
-
-        // Nota: el sonido podría detenerse inmediatamente si el objeto `muerteSound` se destruye.
-        // Para evitarlo, tenés que almacenar `muerteSound` como atributo de clase (como hiciste con otros).
-    }
-} */
-
 void SoundManager::playPjKillSoundEffect(const Personaje& personaje) {
     if (personaje.getVida() == 0 && soundEffectsEnabled) {
 
@@ -151,29 +125,21 @@ void SoundManager::playGemaDeExperienciaSoundEffect() {
 }
 
 void SoundManager::playPocionDeVidaSoundEffect() {
-    if (soundEffectsEnabled) {
-        // std::cout << "Sonido de pocion reproducido\n";
+    if (soundEffectsEnabled)
         pocionSound.play();
-    }
 }
 
 void SoundManager::playContactoDanioBossSoundEffect() {
-    if (soundEffectsEnabled) {
-       // std::cout << "Sonido de Danio Boss reproducido\n";
+    if (soundEffectsEnabled)
         contactoBossSound.play();
-    }
 }
 
 void SoundManager::playContactoDanioSoundEffect() {
-    if (soundEffectsEnabled) {
-        // std::cout << "Sonido de Danio Boss reproducido\n";
+    if (soundEffectsEnabled)
         contactoSound.play();
-    }
 }
 
 void SoundManager::playDisparoSoundEffect() {
-    if (soundEffectsEnabled) {
-       // std::cout << "Sonido de Disparo reproducido\n";
+    if (soundEffectsEnabled)
         disparoSound.play();
-    }
 }

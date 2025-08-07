@@ -35,7 +35,7 @@ void ChunkManager::updateChunksAround(const sf::Vector2f& playerPos) {
 }
 
 TileMap ChunkManager::generateChunk(int chunkX, int chunkY) {
-//    std::cout << "Generando chunk en: (" << chunkX << ", " << chunkY << ")\n";
+
 
     TileMap map;
 

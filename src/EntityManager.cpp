@@ -22,6 +22,7 @@ void EntityManager::update(float deltaTime, sf::View& view) {
 void EntityManager::render(sf::RenderWindow& window) {
     for (auto* e : entities)
         window.draw(*e);
+
 }
 
 void EntityManager::add(Entity* entity) {
@@ -60,7 +61,7 @@ void EntityManager::setEnemyTextures(const std::vector<sf::Texture*>& textures) 
     enemyTextures = textures;
 }
 
-void EntityManager::spawnEnemyWave(int cantidadTotal, sf::Vector2f zonaCentro, float radio, float distanciaMinima) {
+voidEntityManager::spawnEnemyWave(int cantidadTotal, sf::Vector2f zonaCentro, float radio, float distanciaMinima) {
     if (enemyTextures.empty() || cantidadTotal <= 0)
         return;
 

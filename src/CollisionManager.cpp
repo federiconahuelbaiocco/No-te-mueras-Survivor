@@ -23,7 +23,7 @@ void CollisionManager::checkCollisions() {
                 }
                 else if (auto* boss = dynamic_cast<Boss*>(otra)) {
                     if (proyectil->getBounds().intersects(boss->getHitbox())) {
-                        enemigo->recibirDanio(personaje->getDanio());
+                        boss->recibirDanio(personaje->getDanio());
                         proyectil->kill();
                         break;
                     }

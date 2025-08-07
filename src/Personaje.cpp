@@ -17,34 +17,6 @@ Personaje::Personaje(sf::Texture& texturaVivo, sf::Texture& deathTexture, SoundM
     setSpriteOrigin(ancho / 2.f, alto / 2.f);
 }
 
-
-SaveData Personaje::generarSaveData(const std::string& nombreJugador) const {
-    auto pos = getPosition();
-    return SaveData(
-        nombreJugador,
-        pos.x, pos.y,
-        vida, vidaMaxima,
-        xp, xpParaSubir,
-        nivel,
-        danio,
-        score
-    );
-}
-
-// Restaura cada campo desde el registro binario
-void Personaje::cargarDesdeSaveData(const SaveData& data) {
-    setPosition({ data.getX(), data.getY() });
-    vida        = data.getVida();
-    vidaMaxima  = data.getVidaMaxima();
-    xp          = data.getXP();
-    xpParaSubir = data.getXPParaSubir();
-    nivel       = data.getNivel();
-    danio       = data.getDanio();
-    score       = data.getScore();
-
-    // Asegura que la barra de vida, animaciones, etc., estén al tanto del nuevo estado
-    // (por ejemplo, podrías actualizar el HUD aquí)
-}
 void Personaje::update(float deltaTime, sf::View& view) {
     if ((estaRecibiendoDanio || estaSiendoCurado || estaRecolectandoXP) && flashClock.getElapsedTime().asMilliseconds() > 250) {
         sprite.setColor(sf::Color::White);
@@ -140,7 +112,7 @@ void Personaje::subirNivel() {
     velocidad += 5.f;
     vida = vidaMaxima;
     danio = 1 + static_cast<int>(nivel * 1.f);
-    std::cout << "¡Subiste al nivel " << nivel << "! Vida: " << vidaMaxima << ", Daño: " << danio << ", Velocidad: " << velocidad << ", Próxima XP: " << xpParaSubir << "\n";
+    ///std::cout << "¡Subiste al nivel " << nivel << "! Vida: " << vidaMaxima << ", Daño: " << danio << ", Velocidad: " << velocidad << ", Próxima XP: " << xpParaSubir << "\n";
 
     sprite.setColor(sf::Color(255, 215, 0));
     estaRecolectandoXP = true;
